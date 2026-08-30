@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#150508">
+<meta name="description" content="You are cordially invited to the royal wedding of Imraj Molla & Khusbo — 2027.">
+<title>Imraj & Khusbo — Wedding Invitation 2027</title>
+
+<!--
+  ══════════════════════════════════════════════════════════════════
+   IMRAJ MOLLA  &  KHUSBO  —  ROYAL INDIAN WEDDING INVITATION (2027)
+  ══════════════════════════════════════════════════════════════════
+   HOW TO EDIT — everything lives in ONE place, in the <script> at
+   the bottom of this file. Look for the "WEDDING CONFIGURATION" block:
+
+     1. weddingConfig  → names, date, time, venue, Maps URL, RSVP link
+     2. weddingEvents  → the events timeline
+     3. galleryImages  → swap the placeholder photos for your own
+
+   MUSIC: create a folder named  music/  next to this file and save
+   your song as  music/wedding.mp3  — it will be picked up automatically.
+   Until then (and if the file is missing) a soft generated sitar-style
+   melody plays instead, so the music button always works.
+
+   DATE: the moment you set  weddingDate: "2027-11-14T20:00:00"
+   (for example), the countdown starts and every "Coming Soon" date
+   on the page fills itself in.
+  ══════════════════════════════════════════════════════════════════
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500&family=Rozha+One&display=swap" rel="stylesheet">
+
+<style>
+/* ════════════════════ 1. DESIGN TOKENS ════════════════════ */
+:root{
+  --maroon-950:#150508; --maroon-900:#1e0810; --maroon-800:#2b0c17;
+  --maroon-700:#47121f; --maroon-600:#5e1826;
+  --red-700:#8e1c2e;    --red-600:#a4253a;
+  --green-900:#11261d;  --green-deep:#0d1f17;
+  --gold-200:#f4e3b2;   --gold-300:#e9cd8a;   --gold-400:#d8b45f;
+  --gold-500:#c19a4a;   --gold-600:#9a7733;
+  --ivory:#f6eedd;      --ivory-2:#efe3c7;    --ivory-3:#e7d6b0;
+  --ink:#3b2222;        --ink-soft:#6b4a44;
+  --foil:linear-gradient(172deg,#f6e3ac 0%,#e0bd6d 32%,#b0873a 58%,#e8cd8a 82%,#c19a4a 100%);
+  --ff-display:'Rozha One',serif;
+  --ff-serif:'Cormorant Garamond',Georgia,serif;
+  --ff-sans:'Jost',sans-serif;
+  /* subtle hand-drawn damask / paisley lattice (gold on dark, maroon on ivory) */
+  --damask-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23d8b45f' stroke-opacity='.5' stroke-width='1'%3E%3Cpath d='M42 16c11 0 17 7.5 17 16 0 11.5-10.5 14.5-13.5 25-2 7 2.5 13.5 10 13.5'/%3E%3Cpath d='M42 16c-11 0-17 7.5-17 16 0 11.5 10.5 14.5 13.5 25 2 7-2.5 13.5-10 13.5'/%3E%3Ccircle cx='42' cy='16' r='1.5'/%3E%3Cpath d='M0 42h9M75 42h9'/%3E%3C/g%3E%3C/svg%3E");
+  --damask-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%235e1826' stroke-opacity='.35' stroke-width='1'%3E%3Cpath d='M42 16c11 0 17 7.5 17 16 0 11.5-10.5 14.5-13.5 25-2 7 2.5 13.5 10 13.5'/%3E%3Cpath d='M42 16c-11 0-17 7.5-17 16 0 11.5 10.5 14.5 13.5 25 2 7-2.5 13.5-10 13.5'/%3E%3Ccircle cx='42' cy='16' r='1.5'/%3E%3Cpath d='M0 42h9M75 42h9'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ════════════════════ 2. BASE ════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  background:var(--maroon-950);color:var(--ivory);
+  font:400 1.05rem/1.7 var(--ff-serif);
+  -webkit-font-smoothing:antialiased;overflow-x:clip;
+}
+body.locked{overflow:hidden}
+img{max-width:100%}
+button{font:inherit;color:inherit}
+a{color:inherit}
+::selection{background:var(--red-700);color:var(--ivory)}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--maroon-950)}
+::-webkit-scrollbar-thumb{background:var(--maroon-600);border-radius:6px;border:2px solid var(--maroon-950)}
+:focus-visible{outline:2px solid var(--gold-400);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:1080px;margin:0 auto;position:relative}
+.sec{position:relative;overflow:hidden;padding:clamp(4.2rem,10vw,7.5rem) clamp(1.25rem,5vw,2.8rem)}
+.sec-ivory{background-color:var(--ivory);background-image:var(--damask-light);background-size:84px 84px;color:var(--ink)}
+.sec-dark{background-color:var(--maroon-900);background-image:var(--damask-dark);background-size:84px 84px;color:var(--ivory)}
+.sec-green{background-color:var(--green-900);background-image:var(--damask-dark);background-size:84px 84px;color:var(--ivory)}
+
+/* Section headings — label + Rozha One title + lotus divider */
+.sec-head{text-align:center;margin-bottom:clamp(2.4rem,6vw,3.8rem)}
+.sec-label{display:flex;align-items:center;justify-content:center;gap:.95rem;font:300 .68rem var(--ff-sans);letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:var(--gold-500)}
+.sec-label::before,.sec-label::after{content:"";width:34px;height:1px;background:currentColor;opacity:.55}
+.sec-title{font-family:var(--ff-display);font-weight:400;font-size:clamp(1.85rem,6vw,2.9rem);line-height:1.25;margin-top:1rem}
+.divider-ic{display:block;width:clamp(150px,36vw,230px);height:auto;margin:1.2rem auto 0;color:var(--gold-500)}
+.sec-ivory .sec-title{color:var(--maroon-700)}
+.sec-dark .sec-title,.sec-green .sec-title{color:var(--ivory)}
+.sec-head.left{text-align:left}
+.sec-head.left .sec-label{justify-content:flex-start}
+.sec-head.left .divider-ic{margin:1.2rem 0 0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;cursor:pointer;
+  font:400 .76rem var(--ff-sans);letter-spacing:.18em;text-indent:.09em;text-transform:uppercase;
+  padding:1.05em 2.1em;border-radius:999px;border:1px solid transparent;
+  transition:transform .3s ease,background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .3s ease;touch-action:manipulation}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-gold{background:var(--gold-500);color:#2b1608}
+.btn-gold:hover{background:var(--gold-400);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(154,119,51,.7)}
+.btn-ghost{border-color:rgba(94,24,38,.45);color:var(--maroon-700);background:transparent}
+.btn-ghost:hover{background:rgba(94,24,38,.07);transform:translateY(-2px)}
+.btn-gold.on-dark{background:var(--gold-500);color:#2b1608}
+.link-btn{display:inline-flex;align-items:center;gap:.55em;background:none;border:1px solid rgba(216,180,95,.45);border-radius:999px;
+  padding:.7em 1.6em;cursor:pointer;color:var(--gold-300);font:300 .7rem var(--ff-sans);letter-spacing:.22em;text-transform:uppercase;
+  transition:border-color .3s,color .3s,background .3s}
+.link-btn svg{width:14px;height:14px}
+.link-btn:hover{border-color:var(--gold-300);color:var(--gold-200);background:rgba(216,180,95,.08)}
+
+/* Ornate double frame with paisley corners */
+.ornate{position:relative;border:1px solid rgba(154,119,51,.55)}
+.ornate::before{content:"";position:absolute;inset:7px;border:1px solid rgba(154,119,51,.3);pointer-events:none}
+.panel-card{max-width:760px;margin:0 auto;padding:clamp(2.6rem,7vw,4.2rem) clamp(1.4rem,5vw,3.4rem)}
+.corner{position:absolute;width:34px;height:34px;color:var(--gold-600);pointer-events:none}
+.corner.tl{top:-1px;left:-1px}.corner.tr{top:-1px;right:-1px;transform:scaleX(-1)}
+.corner.bl{bottom:-1px;left:-1px;transform:scaleY(-1)}.corner.br{bottom:-1px;right:-1px;transform:scale(-1)}
+
+/* Scroll reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .95s ease,transform .95s cubic-bezier(.2,.7,.3,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* ════════════════════ 3. INTRO — ENVELOPE & WAX SEAL ════════════════════ */
+.intro{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;
+  background-color:var(--maroon-950);
+  background-image:var(--damark-dark),var(--damask-dark),radial-gradient(120% 90% at 50% 30%,#2b0c17 0%,#1e0810 55%,#140409 100%);
+  background-size:84px 84px,84px 84px,auto;
+  transition:opacity .85s ease,transform .85s ease;will-change:opacity,transform}
+.intro::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 32%,transparent 42%,rgba(8,1,4,.6) 100%)}
+.intro.dissolve{opacity:0;transform:scale(1.06);pointer-events:none}
+#fxIntro{position:absolute;inset:0;z-index:3;pointer-events:none}
+.intro-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:clamp(1.3rem,4vh,2.4rem);padding:1rem}
+
+.envelope-scene{perspective:1200px}
+.envelope{position:relative;width:min(88vw,470px);aspect-ratio:23/17;perspective:1000px}
+.env-shadow{position:absolute;left:6%;right:6%;bottom:-9%;height:22%;background:rgba(0,0,0,.5);filter:blur(26px);border-radius:50%}
+
+/* envelope back panel */
+.env-back{position:absolute;inset:0;z-index:1;background-color:#3a0e1a;background-image:var(--damask-dark);background-size:70px 70px;
+  box-shadow:inset 0 0 0 1px rgba(216,180,95,.35),inset 0 0 60px rgba(0,0,0,.45)}
+
+/* the letter (invitation card) hidden inside */
+.env-letter{position:absolute;left:5.5%;right:5.5%;top:4.5%;bottom:4.5%;z-index:10;
+  transition:transform 1.2s cubic-bezier(.22,.9,.32,1)}
+#envelope.card-out .env-letter{transform:translateY(-108%)}
+.letter-card{position:relative;height:100%;background:var(--ivory);border:1px solid rgba(154,119,51,.65);
+  box-shadow:0 18px 45px -18px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6vh,12px);padding:6%}
+.letter-card::before{content:"";position:absolute;inset:6px;border:1px solid rgba(154,119,51,.35);pointer-events:none}
+.lc-mandala{width:clamp(34px,9vw,52px);height:auto;color:var(--gold-600)}
+.lc-hindi{font-family:var(--ff-display);color:var(--maroon-700);font-size:min(5.4vw,23px);line-height:1.2}
+.lc-names{font:italic 600 min(6.2vw,29px)/1.2 var(--ff-serif);color:var(--ink)}
+.lc-rule{position:relative;width:56%;height:1px;background:rgba(154,119,51,.5)}
+.lc-rule::before,.lc-rule::after{content:"";position:absolute;top:50%;width:5px;height:5px;background:var(--gold-600);transform:translateY(-50%) rotate(45deg)}
+.lc-rule::before{left:-2px}.lc-rule::after{right:-2px}
+.lc-year{font:300 .66rem var(--ff-sans);letter-spacing:.42em;text-indent:.42em;color:var(--gold-600)}
+
+/* front pocket with the V cut */
+.env-pocket{position:absolute;inset:0;z-index:20;
+  background-color:#4f1321;
+  background-image:var(--damask-dark),linear-gradient(180deg,#571626 0%,#47121f 75%);
+  background-size:70px 70px,auto;
+  clip-path:polygon(0 0,50% 42%,100% 0,100% 100%,0 100%);
+  box-shadow:inset 0 16px 26px -14px rgba(0,0,0,.55)}
+.env-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.env-text{position:absolute;left:0;right:0;top:59%;text-align:center;color:var(--ivory)}
+.env-kicker{font:300 min(2.4vw,10px) var(--ff-sans);letter-spacing:.4em;text-indent:.4em;text-transform:uppercase;color:var(--gold-300);margin-bottom:min(1.4vh,8px)}
+.env-name{font:600 min(6vw,27px)/1.12 var(--ff-serif);letter-spacing:.06em;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.env-amp{display:flex;align-items:center;justify-content:center;gap:.8rem;color:var(--gold-400);font:italic 500 min(4.2vw,18px) var(--ff-serif);margin:min(.8vh,5px) 0}
+.env-amp::before,.env-amp::after{content:"";width:min(30px,8vw);height:1px;background:currentColor;opacity:.6}
+.env-year{margin-top:min(1.2vh,7px);font-family:var(--ff-display);font-size:min(3.8vw,15px);letter-spacing:.34em;text-indent:.34em;color:var(--gold-300);line-height:1}
+
+/* top flap — rotates open in 3D */
+.env-flap{position:absolute;top:0;left:0;right:0;height:42%;z-index:30;background:#4a1120;
+  transform-origin:50% 0;transform:rotateX(0);
+  transition:transform 1.05s cubic-bezier(.72,.02,.24,1);
+  clip-path:polygon(0 0,100% 0,50% 100%)}
+#envelope.flap-open .env-flap{transform:rotateX(-178deg)}
+#envelope.card-out .env-flap{z-index:5} /* let the rising card pass in front of the open flap */
+.flap-decor{position:absolute;inset:0;backface-visibility:hidden}
+.flap-art,.flap-backart{position:absolute;inset:0;width:100%;height:100%}
+.flap-backart{transform:rotateX(180deg);backface-visibility:hidden}
+.flap-motif{position:absolute;left:50%;top:13%;transform:translateX(-50%);width:32%;max-width:118px;height:auto;color:rgba(216,180,95,.5)}
+
+/* the royal wax seal — the star of the show */
+.seal-btn{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);
+  width:clamp(84px,25%,112px);aspect-ratio:1;z-index:40;background:none;border:none;padding:0;
+  cursor:pointer;touch-action:manipulation;transition:transform .3s ease,opacity .5s ease .08s}
+.seal-btn::before{content:"";position:absolute;inset:-5%;border-radius:50%;border:1px solid rgba(233,205,138,.75);opacity:0;animation:ripple 2.6s ease-out infinite}
+.seal-btn>svg{width:100%;height:100%;display:block;animation:sealPulse 2.6s ease-in-out infinite;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+#envelope.seal-pressed .seal-btn{transform:translate(-50%,-50%) scale(.88) rotate(-8deg)}
+#envelope.seal-pressed .seal-btn::before,#envelope.seal-pressed .seal-btn>svg{animation:none}
+#envelope.flap-open .seal-btn{opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(1.18) rotate(-14deg)}
+
+.seal-hint{font:300 .74rem var(--ff-sans);letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;
+  color:rgba(233,205,138,.85);animation:hintPulse 2.6s ease-in-out infinite;text-align:center;padding:0 1rem}
+.intro.opening .seal-hint{opacity:0;transition:opacity .4s ease;animation:none}
+
+/* ════════════════════ 4. NAVIGATION ════════════════════ */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+  padding:.85rem clamp(1.2rem,4vw,2.6rem);background:rgba(21,6,10,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(216,180,95,.22);transform:translateY(-110%);
+  transition:transform .6s cubic-bezier(.2,.7,.3,1) .2s}
+body.opened .nav{transform:none}
+.nav-brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand-seal{width:36px;height:36px;border-radius:50%;border:1px solid rgba(216,180,95,.7);display:grid;place-items:center;
+  font:600 .78rem var(--ff-serif);color:var(--gold-300);letter-spacing:.05em;flex:none}
+.brand-text{font:italic 500 1.02rem var(--ff-serif);color:var(--ivory)}
+.nav-links{display:flex;gap:clamp(1.2rem,2.6vw,2.4rem)}
+.nav-links a{font:400 .7rem var(--ff-sans);letter-spacing:.22em;text-transform:uppercase;color:rgba(246,238,221,.82);
+  text-decoration:none;padding:.45em 0;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold-400);transform:scaleX(0);transform-origin:center;transition:transform .35s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--gold-300)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-burger{display:none;background:none;border:none;cursor:pointer;padding:10px 6px}
+.nav-burger span{display:block;width:22px;height:1.5px;background:var(--gold-300);margin:2.6px 0;transition:transform .3s ease,opacity .3s ease}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.7px) rotate(-45deg)}
+
+.menu{position:fixed;inset:0;z-index:95;background:rgba(16,4,9,.97);display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:opacity .4s ease,visibility .4s ease}
+.menu.open{opacity:1;visibility:visible}
+.menu nav{display:flex;flex-direction:column;gap:clamp(1.1rem,4vh,1.9rem);text-align:center}
+.menu a{font-family:var(--ff-display);font-size:clamp(1.7rem,7vw,2.5rem);color:var(--ivory);text-decoration:none;letter-spacing:.04em;transition:color .3s}
+.menu a:hover{color:var(--gold-300)}
+.menu a i{font-style:normal;display:block;font:300 .62rem var(--ff-sans);letter-spacing:.4em;color:var(--gold-500);margin-bottom:.25rem}
+.menu-foot{position:absolute;bottom:2.2rem;left:0;right:0;text-align:center;font:300 .68rem var(--ff-sans);letter-spacing:.3em;text-transform:uppercase;color:rgba(233,205,138,.6)}
+
+/* ════════════════════ 5. HERO — THE NIGHT ════════════════════ */
+.hero{position:relative;min-height:100svh;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:6.5rem 1rem 4.5rem;overflow:hidden;
+  background-color:var(--maroon-900);
+  background-image:var(--damask-dark),radial-gradient(120% 90% at 50% 28%,#2b0c17 0%,#1e0810 55%,#140409 100%);
+  background-size:84px 84px,auto}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 85% at 50% 32%,transparent 42%,rgba(8,1,4,.55) 100%)}
+.hero-bg{position:absolute;inset:0;pointer-events:none}
+.hero-mandala{position:absolute;left:50%;top:50%;width:min(88vw,620px);height:min(88vw,620px);transform:translate(-50%,-53%);color:var(--gold-400);opacity:.07}
+.hero-mandala svg{width:100%;height:100%;display:block;animation:spin 90s linear infinite}
+.hero-moon{position:absolute;top:11%;right:8%;width:clamp(54px,9vw,100px);height:auto;color:var(--gold-300);opacity:.5;animation:floaty 9s ease-in-out infinite}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#e9cd8a;animation:twinkle 4.5s ease-in-out infinite}
+.hero-inner{position:relative;max-width:860px}
+.hero-lotus{width:34px;height:34px;margin:0 auto 1.1rem;display:block;color:var(--gold-400)}
+.hero-hindi{font-family:var(--ff-display);font-size:clamp(1.9rem,7.5vw,3.4rem);color:var(--gold-300);letter-spacing:.08em;line-height:1.2}
+.hero-names{margin:1.2rem 0 1.4rem;display:flex;flex-direction:column;gap:.15rem}
+.hero-names .n{font-family:var(--ff-serif);font-weight:600;font-size:clamp(2.5rem,11.5vw,6.2rem);line-height:1.05;letter-spacing:.05em;text-transform:uppercase;
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 14px rgba(0,0,0,.4))}
+.hero-amp{display:flex;align-items:center;justify-content:center;gap:1.1rem;color:var(--gold-400);font:italic 500 clamp(1.5rem,5vw,2.6rem) var(--ff-serif);margin:.45rem 0}
+.amp-line{width:clamp(38px,10vw,84px);height:1px;background:currentColor;opacity:.65}
+.hero-invite{font:italic 400 clamp(1.05rem,3.4vw,1.5rem)/1.65 var(--ff-serif);color:rgba(246,238,221,.9);max-width:580px;margin:0 auto}
+.hero-year{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin:1.7rem 0 1.3rem}
+.yr-line{width:clamp(44px,12vw,90px);height:1px;background:rgba(216,180,95,.55)}
+.yr{font-family:var(--ff-display);font-size:clamp(1.5rem,5.5vw,2.4rem);color:var(--gold-300);letter-spacing:.28em;text-indent:.28em;line-height:1}
+.hero-meta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.55rem 1rem;
+  font:300 .72rem var(--ff-sans);letter-spacing:.26em;text-transform:uppercase;color:rgba(246,238,221,.78)}
+.dot{width:5px;height:5px;background:var(--gold-500);transform:rotate(45deg);flex:none}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);width:1px;height:54px;overflow:hidden;opacity:.75}
+.scroll-cue i{position:absolute;left:0;top:0;width:100%;height:45%;background:var(--gold-400);animation:cue 2.1s ease-in-out infinite}
+
+/* ════════════════════ 6. COUNTDOWN ════════════════════ */
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:clamp(.5rem,2.5vw,1.5rem);flex-wrap:wrap}
+.cd-unit{min-width:clamp(62px,17vw,106px)}
+.cd-arch{background:var(--ivory-2);border:1px solid rgba(154,119,51,.6);border-radius:999px 999px 12px 12px;
+  padding:clamp(1.1rem,4vw,1.7rem) .4rem 1rem;text-align:center;
+  box-shadow:inset 0 0 0 4px var(--ivory),inset 0 0 0 5px rgba(154,119,51,.35)}
+.cd-num{font:600 clamp(2.1rem,8vw,3.5rem)/1.1 var(--ff-serif);color:var(--maroon-700);display:block}
+.cd-num.tick{animation:tick .45s ease}
+.cd-label{display:block;margin-top:.6rem;font:300 .6rem var(--ff-sans);letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;color:var(--gold-600);text-align:center}
+.cd-sep{align-self:center;width:6px;height:6px;background:var(--gold-500);transform:rotate(45deg);margin-top:clamp(1.5rem,5vw,2.5rem)}
+.cd-note{margin-top:1.7rem;text-align:center;font:italic 400 1.02rem/1.6 var(--ff-serif);color:var(--ink-soft)}
+
+/* ════════════════════ 7. THE WEDDING — TEMPLE ARCH ════════════════════ */
+.arch-frame{position:relative;max-width:600px;margin:0 auto;
+  padding:clamp(5rem,17vw,7.5rem) clamp(1.5rem,6vw,3rem) clamp(2rem,6vw,3rem);
+  border:1px solid rgba(216,180,95,.5);border-radius:50% 50% 16px 16px / 250px 250px 16px 16px}
+.arch-frame::before{content:"";position:absolute;inset:8px;border:1px solid rgba(216,180,95,.25);
+  border-radius:50% 50% 12px 12px / 240px 240px 12px 12px;pointer-events:none}
+.arch-lotus{position:absolute;top:clamp(44px,11vw,84px);left:50%;transform:translateX(-50%);width:36px;height:36px;color:var(--gold-400)}
+.detail-row{display:grid;grid-template-columns:56px 1fr;gap:1.1rem;align-items:center;padding:1.35rem 0;
+  border-bottom:1px solid rgba(216,180,95,.18);text-align:left}
+.detail-row:last-of-type{border-bottom:none}
+.d-icon{width:52px;height:52px;border-radius:50%;border:1px solid rgba(216,180,95,.55);display:grid;place-items:center;color:var(--gold-300)}
+.d-icon svg{width:22px;height:22px}
+.d-label{display:block;font:300 .62rem var(--ff-sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold-400);margin-bottom:.35rem}
+.d-value{font:600 clamp(1.25rem,4.5vw,1.55rem)/1.25 var(--ff-serif);color:var(--ivory)}
+.d-sub{display:block;margin-top:.35rem;font:italic 400 .95rem var(--ff-serif);color:rgba(246,238,221,.6)}
+.wedding-note{margin-top:1.9rem;text-align:center;font:italic 400 1.02rem/1.65 var(--ff-serif);color:rgba(246,238,221,.75)}
+
+/* ════════════════════ 8. OUR STORY ════════════════════ */
+.story-grid{display:grid;gap:clamp(2.2rem,6vw,3.5rem);max-width:980px;margin:0 auto;align-items:center}
+.story-med{justify-self:center;animation:floaty2 8s ease-in-out infinite}
+.med-ring{position:relative;padding:14px;border-radius:50%;border:1px solid rgba(154,119,51,.55)}
+.med-ring::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1px dashed rgba(154,119,51,.45)}
+.med-ring svg{display:block;width:clamp(128px,32vw,172px);height:auto}
+.story-lede{font:italic 500 clamp(1.2rem,4vw,1.5rem)/1.55 var(--ff-serif);color:var(--maroon-700);margin-bottom:1.4rem}
+.story-p{font:400 1.05rem/1.85 var(--ff-serif);color:var(--ink);margin-bottom:1.1rem;max-width:62ch}
+.story-p:first-of-type::first-letter{font-family:var(--ff-display);font-size:3.1em;float:left;line-height:.82;padding:.08em .12em 0 0;color:var(--maroon-700)}
+.story-quote{margin-top:1.6rem;padding-left:1.1rem;border-left:2px solid var(--gold-500);
+  font:italic 500 1.15rem/1.6 var(--ff-serif);color:var(--maroon-700)}
+
+/* ════════════════════ 9. EVENTS TIMELINE ════════════════════ */
+.ev-mandala{position:absolute;right:-150px;top:50%;transform:translateY(-50%);width:430px;height:430px;color:var(--gold-400);opacity:.05;pointer-events:none}
+.timeline{position:relative;max-width:780px;margin:0 auto;padding-top:.5rem}
+.timeline::before{content:"";position:absolute;left:27px;top:0;bottom:0;width:1px;background:rgba(216,180,95,.35)}
+.tl-item{position:relative;padding:0 0 3rem 76px}
+.tl-node{position:absolute;left:27px;top:-2px;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;
+  border:1px solid rgba(216,180,95,.6);background:var(--green-deep);display:grid;place-items:center;color:var(--gold-300);
+  box-shadow:0 0 0 5px var(--green-900)}
+.tl-node svg{width:24px;height:24px}
+.tl-title{font-family:var(--ff-display);font-weight:400;font-size:clamp(1.35rem,4.5vw,1.75rem);color:var(--gold-200);margin:.35rem 0 .5rem}
+.tl-blurb{font:italic 400 1rem/1.6 var(--ff-serif);color:rgba(246,238,221,.72);margin-bottom:.9rem;max-width:46ch}
+.tl-meta p{font:300 .76rem var(--ff-sans);letter-spacing:.14em;text-transform:uppercase;color:rgba(246,238,221,.85);margin-bottom:.25rem}
+.tl-meta b{font-weight:400;color:var(--gold-400);margin-right:.6em}
+
+/* ════════════════════ 10. GALLERY — JHAROKHA ARCHES ════════════════════ */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(13px,3vw,22px);grid-auto-flow:dense;max-width:920px;margin:0 auto}
+.g-item{position:relative;display:block;width:100%;padding:0;border:none;background:var(--ivory-2);cursor:pointer;
+  border-radius:50% 50% 10px 10px / 34% 34% 10px 10px;
+  box-shadow:0 0 0 1px rgba(154,119,51,.75),0 0 0 5px var(--ivory),0 0 0 6px rgba(154,119,51,.4)}
+.g-item img{display:block;width:100%;aspect-ratio:3/4.05;object-fit:cover;border-radius:inherit;transition:transform .8s cubic-bezier(.2,.7,.3,1)}
+.g-item.wide{grid-column:span 2}
+.g-item.wide img{aspect-ratio:4/2.85}
+.g-item:hover img,.g-item:focus-visible img{transform:scale(1.06)}
+.g-cap{position:absolute;left:6px;right:6px;bottom:6px;padding:.7em .9em;background:rgba(43,12,23,.85);color:var(--ivory);
+  font:400 .66rem/1.4 var(--ff-sans);letter-spacing:.14em;text-transform:uppercase;text-align:center;border-radius:0 0 8px 8px;
+  transform:translateY(8px);opacity:0;transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+.g-item:hover .g-cap,.g-item:focus-visible .g-cap{opacity:1;transform:none}
+.gallery-note{margin-top:2.2rem;text-align:center;font:italic 400 1rem var(--ff-serif);color:var(--ink-soft)}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;
+  background:rgba(12,3,7,.94);opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease}
+.lightbox.open{opacity:1;visibility:visible}
+.lb-fig{max-width:min(92vw,880px);text-align:center;position:relative}
+.lb-fig img{max-width:100%;max-height:74vh;display:block;margin:0 auto;border-radius:10px;
+  box-shadow:0 0 0 1px rgba(216,180,95,.6),0 0 0 8px rgba(216,180,95,.1),0 30px 80px rgba(0,0,0,.6);
+  animation:lbIn .4s ease}
+.lb-fig figcaption{margin-top:1.1rem;font:italic 500 1.05rem var(--ff-serif);color:var(--ivory)}
+.lb-count{position:absolute;top:-2.4rem;left:50%;transform:translateX(-50%);font:300 .7rem var(--ff-sans);letter-spacing:.3em;color:var(--gold-400)}
+.lb-btn{position:absolute;width:50px;height:50px;border-radius:50%;border:1px solid rgba(216,180,95,.6);
+  background:rgba(30,8,16,.65);color:var(--gold-300);cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+.lb-btn:hover{background:rgba(94,24,38,.7);color:var(--gold-200)}
+.lb-btn svg{width:18px;height:18px}
+.lb-close{top:18px;right:18px}
+.lb-prev{left:12px;top:50%;transform:translateY(-50%)}
+.lb-next{right:12px;top:50%;transform:translateY(-50%)}
+
+/* ════════════════════ 11. VENUE ════════════════════ */
+.venue-inner{text-align:center;max-width:620px;margin:0 auto}
+.venue-icon{width:78px;height:78px;border-radius:50%;border:1px solid rgba(216,180,95,.55);display:grid;place-items:center;
+  color:var(--gold-300);margin:0 auto 1.4rem}
+.venue-icon svg{width:32px;height:32px}
+.venue-title{font-family:var(--ff-display);font-weight:400;font-size:clamp(2rem,8vw,3rem);color:var(--ivory);margin:.9rem 0 .8rem}
+.venue-sub{font:italic 400 1.02rem/1.7 var(--ff-serif);color:rgba(246,238,221,.72);margin-bottom:2rem}
+
+/* ════════════════════ 12. RSVP ════════════════════ */
+.rsvp-sub{text-align:center;font:italic 400 1.08rem/1.7 var(--ff-serif);color:var(--ink-soft);max-width:520px;margin:0 auto 2.2rem}
+.rsvp-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.rsvp-note{margin-top:1.9rem;text-align:center;font:300 .68rem var(--ff-sans);letter-spacing:.26em;text-transform:uppercase;color:var(--gold-600)}
+
+/* ════════════════════ 13. FOOTER ════════════════════ */
+.footer{position:relative;overflow:hidden;text-align:center;padding:5rem 1.5rem 3.2rem;
+  background-color:var(--maroon-950);background-image:var(--damask-dark);background-size:84px 84px}
+.f-seal{width:86px;height:86px;margin-bottom:1.3rem;filter:drop-shadow(0 6px 16px rgba(0,0,0,.5))}
+.f-names{font:600 1.8rem var(--ff-serif);color:var(--ivory);letter-spacing:.04em}
+.f-sub{margin-top:.4rem;font:300 .7rem var(--ff-sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold-400)}
+.f-div{width:200px;height:auto;margin:1.6rem auto;color:rgba(216,180,95,.6)}
+.f-credit{margin-top:2rem;font:italic 400 .95rem var(--ff-serif);color:rgba(246,238,221,.5)}
+
+/* ════════════════════ 14. FLOATING CONTROLS / TOAST / FX ════════════════════ */
+#fxMain{position:fixed;inset:0;z-index:4;pointer-events:none;display:none}
+body.opened #fxMain{display:block}
+.fab{position:fixed;bottom:18px;z-index:70;width:54px;height:54px;border-radius:50%;cursor:pointer;
+  background:rgba(23,6,11,.85);border:1px solid rgba(201,162,75,.7);color:var(--gold-300);
+  display:none;place-items:center;transition:transform .3s ease,border-color .3s,color .3s}
+.fab:hover{transform:translateY(-3px);border-color:var(--gold-300);color:var(--gold-200)}
+body.opened .fab{display:grid}
+#musicBtn{right:18px}
+#shareBtn{left:18px}
+.fab svg{width:20px;height:20px}
+.fab .disc{position:absolute;inset:7px;border-radius:50%;border:1px dashed rgba(201,162,75,.55);pointer-events:none}
+#musicBtn.playing .disc{animation:spin 5s linear infinite}
+#musicBtn .ic-pause{display:none}
+#musicBtn.playing .ic-note{display:none}
+#musicBtn.playing .ic-pause{display:block}
+
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,14px);z-index:140;max-width:86vw;text-align:center;
+  background:rgba(30,8,15,.95);border:1px solid rgba(216,180,95,.55);color:var(--ivory);
+  font:400 .8rem/1.5 var(--ff-sans);letter-spacing:.05em;padding:.85em 1.5em;border-radius:999px;
+  opacity:0;visibility:hidden;transition:opacity .4s ease,transform .4s ease,visibility .4s}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ════════════════════ 15. KEYFRAMES ════════════════════ */
+@keyframes ripple{0%{transform:scale(.72);opacity:0}25%{opacity:.85}100%{transform:scale(1.38);opacity:0}}
+@keyframes sealPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes hintPulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(-8deg)}}
+@keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes twinkle{0%,100%{opacity:.12}50%{opacity:.8}}
+@keyframes tick{0%{opacity:0;transform:translateY(-10px)}100%{opacity:1;transform:none}}
+@keyframes cue{0%{transform:translateY(-110%)}100%{transform:translateY(240%)}}
+@keyframes lbIn{0%{opacity:0;transform:scale(.97)}100%{opacity:1;transform:none}}
+
+/* ════════════════════ 16. RESPONSIVE ════════════════════ */
+@media (min-width:700px){ .gallery-grid{grid-template-columns:repeat(3,1fr)} }
+@media (min-width:820px){
+  .story-grid{grid-template-columns:230px 1fr}
+  .timeline::before{left:50%}
+  .tl-item{width:calc(50% - 46px);padding:0 0 3.2rem 0}
+  .tl-item:nth-child(even){margin-left:calc(50% + 46px)}
+  .tl-item .tl-node{left:calc(100% + 19px)}
+  .tl-item:nth-child(even) .tl-node{left:-73px}
+}
+@media (min-width:880px){ .nav-links{display:flex} .nav-burger{display:none} }
+@media (max-width:879px){ .nav-links{display:none} .nav-burger{display:block} }
+@media (max-width:560px){ .brand-text{display:none} }
+@media (max-width:420px){ .cd-sep{display:none} .hero-meta{font-size:.64rem;letter-spacing:.2em} }
+@media (max-height:600px){
+  .envelope{width:min(64vw,340px)}
+  .intro-inner{gap:1rem}
+}
+
+/* ════════════════════ 17. REDUCED MOTION ════════════════════ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .seal-btn::before,.seal-btn>svg,.seal-hint,.hero-mandala svg,.hero-moon,.story-med,.scroll-cue i{animation:none!important}
+  .env-flap,.env-letter{transition-duration:.25s}
+  .intro{transition-duration:.3s}
+  .cd-num.tick{animation:none}
+  .g-item img{transition:none}
+  .fab:hover,.btn:hover{transform:none}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- ══════════ HAND-DRAWN SVG ORNAMENT LIBRARY ══════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="waxG" cx="40%" cy="36%" r="75%">
+      <stop offset="0" stop-color="#b23046"/><stop offset=".55" stop-color="#8e1c2e"/><stop offset="1" stop-color="#57101d"/>
+    </radialGradient>
+
+    <!-- mandala -->
+    <symbol id="mandala" viewBox="0 0 200 200">
+      <g fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="100" cy="100" r="96"/>
+        <circle cx="100" cy="100" r="90" stroke-dasharray="1 6" stroke-width="1.6" stroke-linecap="round"/>
+        <path id="mdP" d="M100 14C107 26 107 40 100 54 93 40 93 26 100 14Z"/>
+        <use href="#mdP" transform="rotate(30 100 100)"/><use href="#mdP" transform="rotate(60 100 100)"/>
+        <use href="#mdP" transform="rotate(90 100 100)"/><use href="#mdP" transform="rotate(120 100 100)"/>
+        <use href="#mdP" transform="rotate(150 100 100)"/><use href="#mdP" transform="rotate(180 100 100)"/>
+        <use href="#mdP" transform="rotate(210 100 100)"/><use href="#mdP" transform="rotate(240 100 100)"/>
+        <use href="#mdP" transform="rotate(270 100 100)"/><use href="#mdP" transform="rotate(300 100 100)"/>
+        <use href="#mdP" transform="rotate(330 100 100)"/>
+        <circle cx="100" cy="100" r="48"/>
+        <path id="mdP2" d="M100 54C105 63 105 71 100 78 95 71 95 63 100 54Z"/>
+        <use href="#mdP2" transform="rotate(45 100 100)"/><use href="#mdP2" transform="rotate(90 100 100)"/>
+        <use href="#mdP2" transform="rotate(135 100 100)"/><use href="#mdP2" transform="rotate(180 100 100)"/>
+        <use href="#mdP2" transform="rotate(225 100 100)"/><use href="#mdP2" transform="rotate(270 100 100)"/>
+        <use href="#mdP2" transform="rotate(315 100 100)"/>
+        <circle cx="100" cy="100" r="18"/>
+        <circle cx="100" cy="100" r="6" fill="currentColor" stroke="none"/>
+      </g>
+    </symbol>
+
+    <!-- lotus -->
+    <symbol id="lotus" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M12 4.2c1.7 2.1 1.7 4.9 0 7.3-1.7-2.4-1.7-5.2 0-7.3Z"/>
+        <path d="M6.7 7c2.6.5 4.3 2.2 4.9 4.7C8.9 11.9 7 10.3 6.7 7Z"/>
+        <path d="M17.3 7c-2.6.5-4.3 2.2-4.9 4.7 2.7.2 4.6-1.4 4.9-4.7Z"/>
+        <path d="M3.2 11.4c3-.3 5.3 1 6.6 3.6-3 .6-5.7-1-6.6-3.6Z"/>
+        <path d="M20.8 11.4c-3-.3-5.3 1-6.6 3.6 3 .6 5.7-1 6.6-3.6Z"/>
+        <path d="M5.5 17.6c2-1.6 4.2-2.4 6.5-2.4s4.5.8 6.5 2.4c-2.1 1-4.2 1.5-6.5 1.5s-4.4-.5-6.5-1.5Z"/>
+      </g>
+    </symbol>
+
+    <!-- flourish divider (lotus centre + hairlines) -->
+    <symbol id="divider" viewBox="0 0 320 36">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M10 18h104M310 18h-104"/>
+      </g>
+      <circle cx="124" cy="18" r="1.6" fill="currentColor"/>
+      <circle cx="196" cy="18" r="1.6" fill="currentColor"/>
+      <use href="#lotus" x="148" y="6" width="24" height="24"/>
+    </symbol>
+
+    <!-- paisley corner ornament -->
+    <symbol id="corner" viewBox="0 0 60 60">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M2 58V14C2 7.4 7.4 2 14 2h44"/>
+        <path d="M9 58V17c0-4.4 3.6-8 8-8h41"/>
+        <path d="M20 26c7.2 0 12 4.3 12 10.5 0 5.6-4 9.3-8.8 8.6 3.9-1 5.8-3.9 5-7.2-.9-3.6-5-4.4-8.2-2"/>
+        <path d="M27 11c4.6.4 7.8 2.9 9.3 6.8"/>
+      </g>
+      <circle cx="13" cy="47" r="1.7" fill="currentColor"/>
+      <circle cx="44" cy="13" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <!-- the royal wax seal -->
+    <symbol id="waxseal" viewBox="0 0 140 140">
+      <path d="M70 5C86 2 100 10 108 20c12 6 22 20 21 35 4 13 0 29-10 39-5 13-19 24-34 25-12 7-28 6-39-2C33 113 22 101 20 87 12 77 10 61 17 49 19 35 30 22 44 18 52 10 60 7 70 5Z" fill="url(#waxG)"/>
+      <path d="M70 5C86 2 100 10 108 20c12 6 22 20 21 35 4 13 0 29-10 39-5 13-19 24-34 25-12 7-28 6-39-2C33 113 22 101 20 87 12 77 10 61 17 49 19 35 30 22 44 18 52 10 60 7 70 5Z" fill="none" stroke="#4a0a14" stroke-opacity=".5"/>
+      <circle cx="70" cy="70" r="50" fill="none" stroke="#d8b45f" stroke-width="1.5" opacity=".92"/>
+      <circle cx="70" cy="70" r="45" fill="none" stroke="#d8b45f" stroke-width=".7" opacity=".65"/>
+      <ellipse cx="52" cy="38" rx="26" ry="11" fill="#fff" opacity=".07" transform="rotate(-24 52 38)"/>
+      <g font-family="Cormorant Garamond, serif" font-weight="600" font-size="36" text-anchor="middle">
+        <text x="39" y="83" fill="#3f0a13" transform="translate(-1.2,-1.2)">I</text>
+        <text x="39" y="83" fill="#cf5d70">I</text>
+        <text x="101" y="83" fill="#3f0a13" transform="translate(-1.2,-1.2)">K</text>
+        <text x="101" y="83" fill="#cf5d70">K</text>
+      </g>
+      <path d="M70 71c-5-4.6-8-7.6-8-11 0-2.6 2-4.6 4.6-4.6 1.5 0 2.7.7 3.4 1.8.7-1.1 1.9-1.8 3.4-1.8 2.6 0 4.6 2 4.6 4.6 0 3.4-3 6.4-8 11Z" fill="#3f0a13" transform="translate(-1,-1)"/>
+      <path d="M70 71c-5-4.6-8-7.6-8-11 0-2.6 2-4.6 4.6-4.6 1.5 0 2.7.7 3.4 1.8.7-1.1 1.9-1.8 3.4-1.8 2.6 0 4.6 2 4.6 4.6 0 3.4-3 6.4-8 11Z" fill="#e3b45f"/>
+    </symbol>
+
+    <!-- line icons -->
+    <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/><circle cx="9" cy="14.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12.6" cy="14.5" r=".9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="14.5" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="17.8" r=".9" fill="currentColor" stroke="none"/><circle cx="12.6" cy="17.8" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 1 1 10.3 3.6a7 7 0 0 0 10.2 10.6Z"/></g><path d="M17.8 4.2l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6Z" fill="currentColor"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v9.5h12V10"/><path d="M10.4 19.5v-4.1a1.6 1.6 0 0 1 3.2 0v4.1"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.3 5.4 5.4 0 0 1 21.3 11C19 15.4 12 20 12 20Z" fill="currentColor"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 21.5S5.5 16 5.5 10.6a6.5 6.5 0 0 1 13 0C18.5 16 12 21.5 12 21.5Z"/><circle cx="12" cy="10.5" r="2.3"/></g></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="12" r="2.5"/><circle cx="17.5" cy="5.8" r="2.5"/><circle cx="17.5" cy="18.2" r="2.5"/><path d="M8.3 10.8l6.9-4M8.3 13.2l6.9 4" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 17.5V6.3l10-2.1v11.6"/><circle cx="7" cy="17.5" r="2.5"/><circle cx="17" cy="15.8" r="2.5"/></g></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 5.5v13M15.5 5.5v13"/></g></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></g></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.2h-4.2"/></g></symbol>
+    <symbol id="i-kalash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.2" r="1.7"/><path d="M8.6 9.9c.9 1 2 1.6 3.4 1.6s2.5-.6 3.4-1.6"/><path d="M6.4 12.6h11.2"/><path d="M7 12.6c0 5 2 7.1 5 7.1s5-2.1 5-7.1"/><path d="M9.5 21.2h5"/></g></symbol>
+    <symbol id="i-diya" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 14.5C4.5 17.8 7.9 20 12 20s7.5-2.2 7.5-5.5H4.5Z"/><path d="M3.2 14.5h17.6"/><path d="M12 12.2c1.6-1.9 1.6-4.4 0-7-1.6 2.6-1.6 5.1 0 7Z"/><path d="M12 10.6c.7-.8.7-1.9 0-3-.7 1.1-.7 2.2 0 3Z" fill="currentColor" stroke="none"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- ══════════ INTRO — THE ENVELOPE ══════════ -->
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+  <canvas id="fxIntro" aria-hidden="true"></canvas>
+  <div class="intro-inner">
+    <div class="envelope-scene">
+      <div class="envelope" id="envelope">
+        <div class="env-shadow" aria-hidden="true"></div>
+        <div class="env-back" aria-hidden="true"></div>
+
+        <!-- the card tucked inside -->
+        <div class="env-letter" id="envLetter">
+          <div class="letter-card">
+            <svg class="lc-mandala" viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg>
+            <p class="lc-hindi" lang="hi">शुभ विवाह</p>
+            <p class="lc-names"><span data-cfg="groomFirst"></span> &amp; <span data-cfg="brideFirst"></span></p>
+            <span class="lc-rule" aria-hidden="true"></span>
+            <p class="lc-year" data-cfg="year">2027</p>
+          </div>
+        </div>
+
+        <!-- front pocket -->
+        <div class="env-pocket">
+          <svg class="env-art" viewBox="0 0 460 340" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M2 3L230 141L458 3" fill="none" stroke="#c8a24f" stroke-width="1.6" vector-effect="non-scaling-stroke" opacity=".9"/>
+            <path d="M14 16V326H446V16L230 172L14 16Z" fill="none" stroke="#c8a24f" stroke-width="1.2" vector-effect="non-scaling-stroke" opacity=".85"/>
+            <path d="M22 26V318H438V26L230 180L22 26Z" fill="none" stroke="#c8a24f" stroke-width=".7" stroke-dasharray="1 5" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".6"/>
+            <use href="#corner" x="14" y="292" width="32" height="32" color="#c8a24f"/>
+            <use href="#corner" x="414" y="292" width="32" height="32" color="#c8a24f" transform="scale(-1,1) translate(-460,0)"/>
+          </svg>
+          <div class="env-text">
+            <p class="env-kicker">Wedding Invitation</p>
+            <p class="env-name" data-cfg="groom">Imraj Molla</p>
+            <span class="env-amp" aria-hidden="true">&amp;</span>
+            <p class="env-name" data-cfg="bride">Khusbo</p>
+            <p class="env-year" data-cfg="year">2027</p>
+          </div>
+        </div>
+
+        <!-- the flap -->
+        <div class="env-flap">
+          <svg class="flap-backart" viewBox="0 0 460 157" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M8 8H452L231 148" fill="none" stroke="#c8a24f" stroke-width=".8" vector-effect="non-scaling-stroke" opacity=".5"/>
+          </svg>
+          <div class="flap-decor">
+            <svg class="flap-art" viewBox="0 0 460 157" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M2 2H458L231 154" fill="none" stroke="#c8a24f" stroke-width="1.6" vector-effect="non-scaling-stroke" opacity=".9"/>
+              <path d="M12 11H448L231 140" fill="none" stroke="#c8a24f" stroke-width=".7" stroke-dasharray="1 5" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".65"/>
+            </svg>
+            <svg class="flap-motif" viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg>
+          </div>
+        </div>
+
+        <!-- the wax seal -->
+        <button class="seal-btn" id="sealBtn" aria-label="Tap the seal to open the invitation">
+          <svg viewBox="0 0 140 140" role="img" aria-hidden="true"><use href="#waxseal"/></svg>
+        </button>
+      </div>
+    </div>
+    <p class="seal-hint" id="sealHint">Tap the seal to open the invitation</p>
+  </div>
+</div>
+
+<!-- ══════════ NAVIGATION (appears after the envelope opens) ══════════ -->
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#home">
+    <span class="brand-seal" data-cfg="monogram">I·K</span>
+    <span class="brand-text"><span data-cfg="groomFirst"></span> &amp; <span data-cfg="brideFirst"></span></span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#wedding">Wedding</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#rsvp">RSVP</a>
+  </nav>
+  <button class="nav-burger" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#home"><i>01</i>Home</a>
+    <a href="#story"><i>02</i>Our Story</a>
+    <a href="#wedding"><i>03</i>Wedding</a>
+    <a href="#gallery"><i>04</i>Gallery</a>
+    <a href="#rsvp"><i>05</i>RSVP</a>
+  </nav>
+  <p class="menu-foot"><span data-cfg="groomFirst"></span> &amp; <span data-cfg="brideFirst"></span> · <span data-cfg="year">2027</span></p>
+</div>
+
+<main id="content">
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-mandala"><svg viewBox="0 0 200 200"><use href="#mandala"/></svg></div>
+      <svg class="hero-moon" viewBox="0 0 64 64"><path fill="currentColor" fill-rule="evenodd" d="M28 4a26 26 0 1 0 0 52 26 26 0 0 1 0-52Zm12 8a21 21 0 1 0 0 42 21 21 0 0 1 0-42Z"/><path fill="currentColor" d="M50 12l1.4 3.6L55 17l-3.6 1.4L50 22l-1.4-3.6L45 17l3.6-1.4Z"/></svg>
+      <span class="star" style="left:14%;top:22%;animation-delay:0s"></span>
+      <span class="star" style="left:24%;top:58%;animation-delay:1.4s"></span>
+      <span class="star" style="left:78%;top:66%;animation-delay:.7s"></span>
+      <span class="star" style="left:66%;top:18%;animation-delay:2.2s"></span>
+      <span class="star" style="left:88%;top:44%;animation-delay:3s"></span>
+    </div>
+    <div class="hero-inner">
+      <svg class="hero-lotus rv" style="--d:.05s" viewBox="0 0 24 24" aria-hidden="true"><use href="#lotus"/></svg>
+      <p class="hero-hindi rv" style="--d:.15s" lang="hi">शुभ विवाह</p>
+      <h1 class="hero-names">
+        <span class="n rv" style="--d:.3s" data-cfg="groom">Imraj Molla</span>
+        <span class="hero-amp rv" style="--d:.45s" aria-hidden="true"><i class="amp-line"></i>&amp;<i class="amp-line"></i></span>
+        <span class="n rv" style="--d:.55s" data-cfg="bride">Khusbo</span>
+      </h1>
+      <p class="hero-invite rv" style="--d:.7s">Together with their families,<br>joyfully invite you to celebrate their wedding</p>
+      <div class="hero-year rv" style="--d:.82s" aria-hidden="true"><span class="yr-line"></span><span class="yr" data-cfg="year">2027</span><span class="yr-line"></span></div>
+      <p class="hero-meta rv" style="--d:.92s">
+        <span data-dslot="short">Date Coming Soon</span><i class="dot" aria-hidden="true"></i>
+        <span data-cfg="time">Night</span><i class="dot" aria-hidden="true"></i>
+        <span>At <span data-cfg="venue">Our Home</span></span>
+      </p>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><i></i></div>
+  </section>
+
+  <!-- ══════════ COUNTDOWN ══════════ -->
+  <section class="sec sec-ivory" id="countdown">
+    <div class="wrap">
+      <div class="ornate panel-card rv">
+        <svg class="corner tl" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner tr" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner bl" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner br" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <div class="sec-head">
+          <p class="sec-label">The Auspicious Moment</p>
+          <h2 class="sec-title">Counting Down to Forever</h2>
+          <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+        </div>
+        <div class="cd" role="timer">
+          <div class="cd-unit"><div class="cd-arch"><span class="cd-num" id="cdD">—</span></div><span class="cd-label">Days</span></div>
+          <span class="cd-sep" aria-hidden="true"></span>
+          <div class="cd-unit"><div class="cd-arch"><span class="cd-num" id="cdH">—</span></div><span class="cd-label">Hours</span></div>
+          <span class="cd-sep" aria-hidden="true"></span>
+          <div class="cd-unit"><div class="cd-arch"><span class="cd-num" id="cdM">—</span></div><span class="cd-label">Minutes</span></div>
+          <span class="cd-sep" aria-hidden="true"></span>
+          <div class="cd-unit"><div class="cd-arch"><span class="cd-num" id="cdS">—</span></div><span class="cd-label">Seconds</span></div>
+        </div>
+        <p class="cd-note" id="cdNote">Awaiting the auspicious date — the countdown will begin the moment it is fixed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ THE WEDDING — TEMPLE ARCH ══════════ -->
+  <section class="sec sec-dark" id="wedding">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="sec-label">Save the Evening</p>
+        <h2 class="sec-title">The Wedding</h2>
+        <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+      </div>
+      <div class="arch-frame rv">
+        <svg class="arch-lotus" viewBox="0 0 24 24" aria-hidden="true"><use href="#lotus"/></svg>
+        <div class="detail-row">
+          <span class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+          <div>
+            <span class="d-label">Date</span>
+            <strong class="d-value"><span data-cfg="year">2027</span> · <span data-dslot="long">Coming Soon</span></strong>
+            <em class="d-sub">The auspicious date will be announced shortly</em>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg></span>
+          <div>
+            <span class="d-label">Time</span>
+            <strong class="d-value" data-cfg="time">Night</strong>
+            <em class="d-sub">The ceremonies will begin after sunset</em>
+          </div>
+        </div>
+        <div class="detail-row">
+          <span class="d-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg></span>
+          <div>
+            <span class="d-label">Venue</span>
+            <strong class="d-value" data-cfg="venue">Our Home</strong>
+            <em class="d-sub">Blessed beginnings begin at home</em>
+          </div>
+        </div>
+        <p class="wedding-note">Keep the nights of <span data-cfg="year">2027</span> free for us — the exact date follows soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ OUR STORY ══════════ -->
+  <section class="sec sec-ivory" id="story">
+    <div class="wrap story-grid">
+      <div class="story-med rv">
+        <div class="med-ring">
+          <svg viewBox="0 0 140 140" role="img" aria-label="Imraj and Khusbo wax seal monogram"><use href="#waxseal"/></svg>
+        </div>
+      </div>
+      <div class="story-body">
+        <div class="sec-head left rv">
+          <p class="sec-label">Our Story</p>
+          <h2 class="sec-title">Two hearts, one beautiful journey.</h2>
+          <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+        </div>
+        <p class="story-lede rv">Some stories are written in the stars — ours began quietly, with a smile that felt like coming home.</p>
+        <!-- ✎ EDITABLE: replace these two paragraphs with the couple's real story -->
+        <p class="story-p rv">It began with a meeting neither of them expected to matter — a conversation that lasted only minutes, yet stayed in their hearts for years. What started as friendship slowly deepened into trust, laughter, and the quiet certainty of belonging.</p>
+        <p class="story-p rv">Through seasons of patience and growing understanding, two families wove themselves into one. And when the moment came to promise a lifetime, the answer was already written: it was always going to be each other.</p>
+        <p class="story-quote rv">"And now, under a night sky full of marigolds and light, a new chapter begins."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EVENTS TIMELINE ══════════ -->
+  <section class="sec sec-green" id="events">
+    <svg class="ev-mandala" viewBox="0 0 200 200" aria-hidden="true"><use href="#mandala"/></svg>
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="sec-label">Wedding Festivities</p>
+        <h2 class="sec-title">The Celebrations</h2>
+        <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+      </div>
+      <div class="timeline" id="eventsTrack"><!-- rendered from the weddingEvents array in the script --></div>
+    </div>
+  </section>
+
+  <!-- ══════════ GALLERY ══════════ -->
+  <section class="sec sec-ivory" id="gallery">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <p class="sec-label">Our Album</p>
+        <h2 class="sec-title">Moments</h2>
+        <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"><!-- rendered from the galleryImages array in the script --></div>
+      <p class="gallery-note rv">A glimpse of our journey — many more memories are on their way.</p>
+    </div>
+  </section>
+
+  <!-- ══════════ VENUE ══════════ -->
+  <section class="sec sec-dark" id="venue">
+    <div class="wrap venue-inner rv">
+      <span class="venue-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-home"/></svg></span>
+      <p class="sec-label">The Venue</p>
+      <h2 class="venue-title" data-cfg="venue">Our Home</h2>
+      <p class="venue-sub">There is no place like home for a beginning this special.<br>The full address will arrive with the formal card.</p>
+      <button class="btn btn-gold" id="venueBtn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg>
+        View Location
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════ RSVP ══════════ -->
+  <section class="sec sec-ivory" id="rsvp">
+    <div class="wrap">
+      <div class="ornate panel-card rv">
+        <svg class="corner tl" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner tr" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner bl" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <svg class="corner br" viewBox="0 0 60 60" aria-hidden="true"><use href="#corner"/></svg>
+        <div class="sec-head">
+          <p class="sec-label">RSVP</p>
+          <h2 class="sec-title">Will You Join Us?</h2>
+          <svg class="divider-ic" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+        </div>
+        <p class="rsvp-sub">Your blessings and your presence are the greatest gifts we could ever ask for.</p>
+        <div class="rsvp-btns">
+          <button class="btn btn-gold" id="rsvpYes">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg>
+            Yes, I'll Be There
+          </button>
+          <button class="btn btn-ghost" id="rsvpNo">Sorry, Can't Make It</button>
+        </div>
+        <p class="rsvp-note">Kindly let us know before the festivities begin</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer">
+  <svg class="f-seal" viewBox="0 0 140 140" role="img" aria-label="Imraj and Khusbo wax seal"><use href="#waxseal"/></svg>
+  <p class="f-names"><span data-cfg="groomFirst"></span> &amp; <span data-cfg="brideFirst"></span></p>
+  <p class="f-sub">शुभ विवाह · <span data-cfg="year">2027</span></p>
+  <svg class="f-div" viewBox="0 0 320 36" aria-hidden="true"><use href="#divider"/></svg>
+  <button class="link-btn" id="replayBtn">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-replay"/></svg>
+    Open Invitation Again
+  </button>
+  <p class="f-credit">Crafted with love for our dearest family &amp; friends</p>
+</footer>
+
+<!-- ambient petals & gold dust over the main site -->
+<canvas id="fxMain" aria-hidden="true"></canvas>
+
+<!-- floating controls -->
+<button class="fab" id="musicBtn" aria-label="Play music" aria-pressed="false" title="Music">
+  <span class="disc" aria-hidden="true"></span>
+  <svg class="ic-note" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-note"/></svg>
+  <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pause"/></svg>
+</button>
+<button class="fab" id="shareBtn" aria-label="Share this invitation" title="Share">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-share"/></svg>
+</button>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+  <figure class="lb-fig">
+    <span class="lb-count" id="lbCount"></span>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;background:#150508;color:#f6eedd;font-family:serif;z-index:999;text-align:center;padding:2rem">Please enable JavaScript to open this wedding invitation.</p></noscript>
+
+<script>
+/* ════════════════════════════════════════════════════════════════
+   1. WEDDING CONFIGURATION — ✎ EDIT EVERYTHING HERE
+   ════════════════════════════════════════════════════════════════ */
+const weddingConfig = {
+  groomName : "Imraj Molla",
+  brideName : "Khusbo",
+  weddingYear : "2027",
+
+  /* ✎ THE DATE — set it when confirmed, format "YYYY-MM-DDTHH:MM:SS"
+     Example: "2027-11-14T20:00:00"  (8:00 PM). The moment you set it,
+     the countdown starts AND every "Coming Soon" date fills in itself. */
+  weddingDate : "",                 // leave "" until confirmed
+
+  weddingTime : "Night",            // e.g. "8:00 PM onwards"
+  venue      : "Our Home",
+  venueAddress : "",                // optional: full address text
+
+  /* ✎ LINKS — paste your links between the quotes. Leave "" to show a
+     polite "coming soon" message instead. No numbers are invented. */
+  googleMapsUrl : "",               // e.g. "https://maps.app.goo.gl/…"
+  rsvpWhatsApp  : "",               // e.g. "https://wa.me/91XXXXXXXXXX?text=…"
+
+  /* ✎ MUSIC — put your song at  music/wedding.mp3  (create the folder
+     next to this file). If the file is missing, a soft generated
+     melody plays instead, so the button always works. */
+  musicFile : "music/wedding.mp3"
+};
+
+/* ✎ EVENTS — add / edit / remove freely */
+const weddingEvents = [
+  { icon: "kalash", title: "Wedding Ceremony",
+    blurb: "The sacred vows and seven steps, taken under a sky full of stars.",
+    date: "", useMainDate: true,            // auto-uses the main date once set
+    time: weddingConfig.weddingTime, venue: weddingConfig.venue },
+  { icon: "diya", title: "Reception",
+    blurb: "An evening of music, feasting and dancing to welcome the newly-weds.",
+    date: "Coming Soon", time: "Coming Soon", venue: "Coming Soon" }
+];
+
+/* ✎ GALLERY — replace the picsum placeholder URLs with your own photo
+   paths, e.g. { src:"assets/images/bride.jpg", full:"assets/images/bride.jpg", … }
+   "wide:true" makes an image span the full row. */
+const galleryImages = [
+  { src:"https://picsum.photos/seed/ik-bride/640/860.jpg",     full:"https://picsum.photos/seed/ik-bride/1080/1450.jpg",    alt:"Portrait of the bride",        caption:"The Bride · Khusbo" },
+  { src:"https://picsum.photos/seed/ik-groom/640/860.jpg",     full:"https://picsum.photos/seed/ik-groom/1080/1450.jpg",    alt:"Portrait of the groom",        caption:"The Groom · Imraj" },
+  { src:"https://picsum.photos/seed/ik-couple/1000/720.jpg",   full:"https://picsum.photos/seed/ik-couple/1600/1150.jpg",   alt:"The couple together",          caption:"Together, Always", wide:true },
+  { src:"https://picsum.photos/seed/ik-family/640/860.jpg",    full:"https://picsum.photos/seed/ik-family/1080/1450.jpg",   alt:"Family gathering",             caption:"Family & Blessings" },
+  { src:"https://picsum.photos/seed/ik-prewed/640/860.jpg",    full:"https://picsum.photos/seed/ik-prewed/1080/1450.jpg",   alt:"Pre-wedding photoshoot",       caption:"Pre-Wedding Moments" },
+  { src:"https://picsum.photos/seed/ik-mehndi/640/860.jpg",    full:"https://picsum.photos/seed/ik-mehndi/1080/1450.jpg",   alt:"Mehndi celebration",           caption:"Mehndi & Laughter" },
+  { src:"https://picsum.photos/seed/ik-together/1000/720.jpg", full:"https://picsum.photos/seed/ik-together/1600/1150.jpg", alt:"The couple sharing a moment",  caption:"Two Hearts, One Promise", wide:true },
+  { src:"https://picsum.photos/seed/ik-night/640/860.jpg",     full:"https://picsum.photos/seed/ik-night/1080/1450.jpg",    alt:"Night celebration",            caption:"The Night We Say Yes" }
+];
+
+/* ════════════════════ 2. HELPERS ════════════════════ */
+const $  = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const el = id => document.getElementById(id);
+const RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const C  = weddingConfig;
+C.groomFirst = C.groomName.split(" ")[0];
+C.brideFirst = C.brideName.split(" ")[0];
+C.monogram   = C.groomFirst[0] + "·" + C.brideFirst[0];
+
+let toastT;
+function toast(msg){
+  const t = el("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove("show"), 3200);
+}
+function parseDate(str){
+  if(!str) return null;
+  const d = new Date(str);
+  return isNaN(d.getTime()) ? null : d;    // "2027-XX-XX…" safely returns null
+}
+
+/* ════════════════════ 3. FILL PAGE FROM CONFIG ════════════════════ */
+document.title = C.groomFirst + " & " + C.brideFirst + " — Wedding Invitation " + C.weddingYear;
+ $$("[data-cfg]").forEach(node => {
+  const key = node.dataset.cfg;
+  if(C[key] != null) node.textContent = C[key];
+});
+function applyDates(){
+  const d = parseDate(C.weddingDate);
+  if(!d || d.getTime() < Date.now()) return;
+  const long  = d.toLocaleDateString("en-IN", { weekday:"long", day:"numeric", month:"long", year:"numeric" });
+  const short = d.toLocaleDateString("en-IN", { day:"numeric", month:"short", year:"numeric" });
+  $$('[data-dslot="long"]').forEach(n => n.textContent = long);
+  $$('[data-dslot="short"]').forEach(n => n.textContent = short);
+  const mainEv = $('[data-ev="date"]');            // main ceremony auto-date
+  if(mainEv) mainEv.textContent = long;
+}
+applyDates();
+
+/* ════════════════════ 4. EVENTS TIMELINE RENDER ════════════════════ */
+const EV_ICONS = { kalash:"#i-kalash", diya:"#i-diya" };
+weddingEvents.forEach(ev => {
+  const item = document.createElement("article");
+  item.className = "tl-item rv";
+  item.innerHTML =
+    '<span class="tl-node"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="' + (EV_ICONS[ev.icon] || "#i-kalash") + '"/></svg></span>' +
+    '<h3 class="tl-title">' + ev.title + "</h3>" +
+    '<p class="tl-blurb">' + ev.blurb + "</p>" +
+    '<div class="tl-meta">' +
+      '<p><b>Date</b><span' + (ev.useMainDate ? ' data-ev="date"' : "") + ">" + (ev.date || "Coming Soon") + "</span></p>" +
+      "<p><b>Time</b>" + (ev.time || "Coming Soon") + "</p>" +
+      "<p><b>Venue</b>" + (ev.venue || "Coming Soon") + "</p>" +
+    "</div>";
+  el("eventsTrack").appendChild(item);
+});
+applyDates(); // re-run in case the ceremony node was just created
+
+/* ════════════════════ 5. PARTICLES — GOLD DUST & PETALS ════════════════════ */
+const PETAL_COLORS = ["#c25b74","#a63d52","#d4a24e","#8e1c2e","#d98ba0"];
+class ParticleField{
+  constructor(canvas, opts){
+    this.cv = canvas; this.g = canvas.getContext("2d");
+    this.opts = Object.assign({ dust:0, petals:0 }, opts);
+    this.parts = []; this.running = false; this.raf = null;
+    this.tick = this.tick.bind(this);
+    this.resize = this.resize.bind(this);
+    window.addEventListener("resize", this.resize);
+    this.resize();
+  }
+  resize(){
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const r = this.cv.getBoundingClientRect();
+    this.w = r.width; this.h = r.height;
+    this.cv.width  = Math.max(1, r.width * dpr);
+    this.cv.height = Math.max(1, r.height * dpr);
+    this.g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  dust(){ return { type:0, x:Math.random()*this.w, y:Math.random()*this.h, r:.6+Math.random()*1.3,
+    vx:(Math.random()-.5)*.14, vy:-.06-Math.random()*.22, a:.15+Math.random()*.5, ph:Math.random()*6.28 }; }
+  petal(){ const s = 7+Math.random()*8; return { type:1, x:Math.random()*this.w, y:-30, s,
+    vy:.5+Math.random()*.7, ph:Math.random()*6.28, rot:Math.random()*6.28, vr:(Math.random()-.5)*.02,
+    a:.45+Math.random()*.35, c:PETAL_COLORS[(Math.random()*PETAL_COLORS.length)|0] }; }
+  burst(x, y, n){                                   // celebratory shower
+    if(RM) return;
+    for(let i=0; i<n; i++){
+      if(i % 3 === 0){
+        const a = Math.random()*6.28, v = 1.5+Math.random()*3.5;
+        this.parts.push({ type:2, x, y, vx:Math.cos(a)*v, vy:Math.sin(a)*v-1.4,
+          r:.8+Math.random()*1.6, life:1, decay:.012+Math.random()*.012, a:.9, c:"#f4e3b2" });
+      }else{
+        const p = this.petal();
+        Object.assign(p, { type:3, x:x+(Math.random()-.5)*50, y:y+(Math.random()-.5)*20,
+          vx:(Math.random()-.5)*4.5, vy:-(2+Math.random()*3), vr:(Math.random()-.5)*.18, life:1 });
+        this.parts.push(p);
+      }
+    }
+  }
+  drawPetal(p, alpha){
+    const g = this.g, s = p.s;
+    g.save(); g.translate(p.x, p.y); g.rotate(p.rot); g.globalAlpha = alpha;
+    g.beginPath();
+    g.moveTo(0,-s); g.bezierCurveTo(s*.85,-s*.45, s*.75, s*.55, 0, s);
+    g.bezierCurveTo(-s*.75, s*.55, -s*.85, -s*.45, 0, -s);
+    g.fillStyle = p.c; g.fill();
+    g.globalAlpha = alpha*.35;
+    g.beginPath(); g.moveTo(0,-s*.7); g.lineTo(0,s*.7);
+    g.strokeStyle = "rgba(255,240,210,.8)"; g.lineWidth = .8; g.stroke();
+    g.restore();
+  }
+  tick(){
+    if(!this.running) return;
+    const g = this.g, P = this.parts;
+    g.clearRect(0, 0, this.w, this.h);
+    let ambient = 0, dustN = 0;
+    for(let i = P.length-1; i >= 0; i--){
+      const p = P[i];
+      if(p.type === 0){                              // floating gold dust
+        dustN++;
+        p.x += p.vx; p.y += p.vy; p.ph += .02;
+        if(p.y < -4){ p.y = this.h+4; p.x = Math.random()*this.w; }
+        if(p.x < -4) p.x = this.w+4; else if(p.x > this.w+4) p.x = -4;
+        g.globalAlpha = p.a * (.6 + .4*Math.sin(p.ph));
+        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.29); g.fillStyle = "#e9cd8a"; g.fill();
+      }else if(p.type === 1){                        // drifting petal
+        ambient++;
+        p.ph += .015; p.x += Math.sin(p.ph)*.6; p.y += p.vy; p.rot += p.vr;
+        if(p.y > this.h+30){ p.y = -30; p.x = Math.random()*this.w; }
+        this.drawPetal(p, p.a);
+      }else if(p.type === 2){                        // burst spark
+        p.vy += .06; p.x += p.vx; p.y += p.vy; p.life -= p.decay;
+        if(p.life <= 0){ P.splice(i,1); continue; }
+        g.globalAlpha = p.life * p.a;
+        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.29); g.fillStyle = p.c; g.fill();
+      }else{                                         // burst petal
+        p.vy += .05; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life -= .008;
+        if(p.life <= 0 || p.y > this.h+40){ P.splice(i,1); continue; }
+        this.drawPetal(p, p.a * Math.max(0, p.life));
+      }
+    }
+    g.globalAlpha = 1;
+    if(dustN < this.opts.dust) P.push(this.dust());
+    if(ambient < this.opts.petals && Math.random() < .03) P.push(this.petal());
+    this.raf = requestAnimationFrame(this.tick);
+  }
+  start(){
+    if(RM || this.running) return;
+    this.running = true;
+    for(let i=0; i<this.opts.dust; i++) this.parts.push(this.dust());
+    this.tick();
+  }
+  stop(){
+    this.running = false;
+    cancelAnimationFrame(this.raf);
+    this.g.clearRect(0, 0, this.w, this.h);
+    this.parts = this.parts.filter(p => p.type === 2 || p.type === 3);
+  }
+}
+const introFX = new ParticleField(el("fxIntro"), { dust:38 });
+const mainFX  = new ParticleField(el("fxMain"),  { dust:15, petals:9 });
+document.addEventListener("visibilitychange", () => {
+  if(document.hidden){ introFX.stop(); mainFX.stop(); }
+  else{
+    if(!el("intro").classList.contains("dissolve") && el("intro").style.display !== "none") introFX.start();
+    if(document.body.classList.contains("opened")) mainFX.start();
+  }
+});
+
+/* ════════════════════ 6. AUDIO — SFX + MUSIC (file with generated fallback) ════════════════════ */
+let actx = null;
+function ensureCtx(){
+  try{
+    if(!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    if(actx.state === "suspended") actx.resume();
+  }catch(e){ actx = null; }
+  return actx;
+}
+function noiseBuf(dur){
+  const len = Math.floor(actx.sampleRate * dur);
+  const b = actx.createBuffer(1, len, actx.sampleRate);
+  const d = b.getChannelData(0);
+  for(let i=0; i<len; i++) d[i] = Math.random()*2-1;
+  return b;
+}
+function sfxSeal(){                                  // wax-crack: thump + snap
+  if(!ensureCtx()) return;
+  const t = actx.currentTime;
+  const o = actx.createOscillator(), g = actx.createGain();
+  o.type = "sine"; o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(55, t+.16);
+  g.gain.setValueAtTime(.4, t); g.gain.exponentialRampToValueAtTime(.001, t+.18);
+  o.connect(g).connect(actx.destination); o.start(t); o.stop(t+.2);
+  const src = actx.createBufferSource(); src.buffer = noiseBuf(.14);
+  const bp = actx.createBiquadFilter(); bp.type = "bandpass"; bp.frequency.value = 2200; bp.Q.value = .9;
+  const ng = actx.createGain(); ng.gain.setValueAtTime(.3, t); ng.gain.exponentialRampToValueAtTime(.001, t+.12);
+  src.connect(bp).connect(ng).connect(actx.destination); src.start(t);
+}
+function sfxWhoosh(){                                // card-slide airy sweep
+  if(!ensureCtx()) return;
+  const t = actx.currentTime;
+  const src = actx.createBufferSource(); src.buffer = noiseBuf(.9);
+  const lp = actx.createBiquadFilter(); lp.type = "lowpass";
+  lp.frequency.setValueAtTime(260, t);
+  lp.frequency.exponentialRampToValueAtTime(1800, t+.4);
+  lp.frequency.exponentialRampToValueAtTime(300, t+.85);
+  const g = actx.createGain();
+  g.gain.setValueAtTime(.0001, t);
+  g.gain.exponentialRampToValueAtTime(.14, t+.25);
+  g.gain.exponentialRampToValueAtTime(.0001, t+.85);
+  src.connect(lp).connect(g).connect(actx.destination); src.start(t);
+}
+function sfxChime(){                                 // soft bell as the card arrives
+  if(!ensureCtx()) return;
+  const t = actx.currentTime;
+  [[1046.5,0,.09],[1318.5,.09,.06]].forEach(([f, dt, v]) => {
+    const o = actx.createOscillator(), g = actx.createGain();
+    o.type = "sine"; o.frequency.value = f;
+    g.gain.setValueAtTime(v, t+dt); g.gain.exponentialRampToValueAtTime(.0001, t+dt+1.4);
+    o.connect(g).connect(actx.destination); o.start(t+dt); o.stop(t+dt+1.5);
+  });
+}
+
+/* gentle generative melody — a sitar/santoor-flavoured improvisation over a
+   soft tanpura-style drone. Used only when music/wedding.mp3 is missing. */
+function makeGenerative(ctx){
+  const master = ctx.createGain(); master.gain.value = 0;
+  const comp = ctx.createDynamicsCompressor();
+  master.connect(comp).connect(ctx.destination);
+  const delay = ctx.createDelay(2); delay.delayTime.value = .46;
+  const fb = ctx.createGain(); fb.gain.value = .38;
+  const wet = ctx.createGain(); wet.gain.value = .5;
+  delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(master);
+  const droneG = ctx.createGain(); droneG.gain.value = .05; droneG.connect(master);
+  [[130.81,.5],[196.0,.34],[261.63,.2]].forEach(([f, v]) => {          // C3 · G3 · C4
+    const o = ctx.createOscillator(); o.type = "sine"; o.frequency.value = f;
+    const g = ctx.createGain(); g.gain.value = v;
+    o.connect(g).connect(droneG); o.start();
+  });
+  const lfo = ctx.createOscillator(); lfo.frequency.value = .07;
+  const lg = ctx.createGain(); lg.gain.value = .02;
+  lfo.connect(lg).connect(droneG.gain); lfo.start();
+  const scale = [261.63,293.66,329.63,392.0,440.0,523.25,587.33,659.25]; // C D E G A C D E
+  function pluck(f, vel, when){
+    const t = ctx.currentTime + (when || 0);
+    [[f,"sine",vel,1.7],[f*2,"triangle",vel*.22,.6]].forEach(([fr, ty, v, dur]) => {
+      const o = ctx.createOscillator(); o.type = ty; o.frequency.value = fr;
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0001, t+dur);
+      o.connect(g); g.connect(master); g.connect(delay);
+      o.start(t); o.stop(t+dur+.1);
+    });
+  }
+  let timer = null, running = false;
+  function step(){
+    if(!running) return;
+    const f = scale[(Math.random()*scale.length)|0];
+    pluck(f, .1 + Math.random()*.13);
+    if(Math.random() < .3)  pluck(f*2, .05, .12);
+    if(Math.random() < .22) pluck(scale[(Math.random()*3)|0]/2, .08, .05);
+    timer = setTimeout(step, 550 + Math.random()*1200);
+  }
+  return {
+    start(){ running = true; master.gain.setTargetAtTime(.4, ctx.currentTime, 1.2); step(); },
+    stop(){  running = false; clearTimeout(timer); master.gain.setTargetAtTime(0, ctx.currentTime, .6); }
+  };
+}
+
+/* music manager — prefers the MP3, falls back to the generated melody */
+const musicState = { fileEl:null, gen:null, playing:false, userPaused:false, prepared:false };
+function fadeAudio(a, to, ms){
+  const from = a.volume, t0 = performance.now();
+  (function f(t){
+    const k = Math.min(1, (t-t0)/ms);
+    a.volume = Math.max(0, Math.min(1, from + (to-from)*k));
+    if(k < 1) requestAnimationFrame(f);
+  })(t0);
+}
+function prepareMusic(){                              // called synchronously on the seal tap
+  if(musicState.prepared) return;
+  musicState.prepared = true;
+  ensureCtx();
+  try{
+    const a = new Audio();
+    a.loop = true; a.preload = "auto"; a.volume = 0;
+    a.src = C.musicFile;
+    musicState.fileEl = a;
+    const p = a.play();                               // start silent inside the gesture
+    if(p && p.then) p.catch(() => {});
+  }catch(e){}
+}
+function playMusic(){
+  if(musicState.playing){ updateMusicBtn(); return; }
+  const a = musicState.fileEl;
+  if(a && !a.error){
+    const go = () => { fadeAudio(a, .55, 1200); musicState.playing = true; updateMusicBtn(); };
+    if(a.paused){ const p = a.play(); if(p && p.then) p.then(go).catch(useGen); else go(); }
+    else go();
+  }else useGen();
+  function useGen(){
+    if(!actx && !ensureCtx()){ toast("Music is unavailable in this browser"); return; }
+    if(!musicState.gen) musicState.gen = makeGenerative(actx);
+    musicState.gen.start(); musicState.playing = true; updateMusicBtn();
+  }
+}
+function pauseMusic(){
+  if(musicState.gen && (!musicState.fileEl || musicState.fileEl.error)) musicState.gen.stop();
+  else if(musicState.fileEl){
+    const a = musicState.fileEl;
+    fadeAudio(a, 0, 400);
+    setTimeout(() => a.pause(), 450);
+  }
+  musicState.playing = false; updateMusicBtn();
+}
+function startMusic(){ if(!musicState.userPaused) playMusic(); }
+function updateMusicBtn(){
+  const b = el("musicBtn");
+  b.classList.toggle("playing", musicState.playing);
+  b.setAttribute("aria-pressed", String(musicState.playing));
+  b.setAttribute("aria-label", musicState.playing ? "Pause music" : "Play music");
+}
+el("musicBtn").addEventListener("click", () => {
+  musicState.userPaused = musicState.playing;
+  if(musicState.playing) pauseMusic();
+  else { musicState.userPaused = false; playMusic(); }
+});
+
+/* ════════════════════ 7. THE ENVELOPE OPENING SEQUENCE ════════════════════ */
+const intro = el("intro"), envelope = el("envelope"), sealBtn = el("sealBtn");
+let opening = false, revealReady = false;
+introFX.start();
+sealBtn.focus({ preventScroll: true });
+
+sealBtn.addEventListener("click", openInvitation);
+function openInvitation(){
+  if(opening) return;
+  opening = true;
+  sealBtn.disabled = true;
+  intro.classList.add("opening");
+  envelope.classList.add("seal-pressed");
+  prepareMusic();                                     // audio unlocked inside the user gesture
+  sfxSeal();
+  const T = RM
+    ? { flap:150, card:420, burst:600, dissolve:800,  done:1500 }   // calm, quick
+    : { flap:420, card:1350, burst:1950, dissolve:2600, done:3500 }; // cinematic ~3.5s
+
+  setTimeout(() => { envelope.classList.add("flap-open"); sfxWhoosh(); }, T.flap);
+  setTimeout(() => { envelope.classList.add("card-out"); }, T.card);
+  setTimeout(() => {                                   // petal & gold shower at the card
+    const r = el("envLetter").getBoundingClientRect();
+    introFX.burst(r.left + r.width/2, r.top + 24, 30);
+  }, T.burst);
+  setTimeout(() => {                                   // dissolve into the invitation
+    document.body.classList.add("opened");
+    document.body.classList.remove("locked");
+    intro.classList.add("dissolve");
+    sfxChime();
+    startMusic();
+    initReveal();
+    mainFX.start();
+  }, T.dissolve);
+  setTimeout(() => {
+    intro.style.display = "none";
+    introFX.stop();
+    opening = false;
+    const h = el("home").querySelector("h1");
+    h.setAttribute("tabindex", "-1");
+    h.focus({ preventScroll: true });
+  }, T.done);
+}
+
+/* replay from the footer */
+el("replayBtn").addEventListener("click", () => {
+  window.scrollTo(0, 0);
+  intro.style.display = "";
+  void intro.offsetWidth;                              // force reflow so transitions reset
+  intro.classList.remove("dissolve", "opening");
+  envelope.classList.remove("seal-pressed", "flap-open", "card-out");
+  sealBtn.disabled = false;
+  document.body.classList.add("locked");
+  mainFX.stop();
+  introFX.start();
+  sealBtn.focus({ preventScroll: true });
+});
+
+/* ════════════════════ 8. NAV, MENU & SCROLLSPY ════════════════════ */
+const navToggle = el("navToggle"), menu = el("menu");
+function setMenu(open){
+  menu.classList.toggle("open", open);
+  menu.setAttribute("aria-hidden", String(!open));
+  navToggle.setAttribute("aria-expanded", String(open));
+  navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  document.body.classList.toggle("locked", open);
+  if(open) menu.querySelector("a").focus();
+}
+navToggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+ $$(".menu a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+
+const navLinks = $$(".nav-links a");
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting)
+      navLinks.forEach(a => a.classList.toggle("active", a.hash === "#" + e.target.id));
+  });
+}, { rootMargin: "-45% 0px -50% 0px" });
+["home","story","wedding","gallery","rsvp"].forEach(id => spy.observe(el(id)));
+
+/* ════════════════════ 9. COUNTDOWN ════════════════════ */
+(function initCountdown(){
+  const D = el("cdD"), H = el("cdH"), M = el("cdM"), S = el("cdS"), note = el("cdNote");
+  const target = parseDate(C.weddingDate);
+  if(!target || target.getTime() <= Date.now()) return; // pending state stays elegant
+  note.textContent = "Counting every moment until " +
+    target.toLocaleDateString("en-IN", { day:"numeric", month:"long", year:"numeric" }) + ".";
+  const set = (node, val) => {
+    const t = String(val).padStart(2, "0");
+    if(node.textContent !== t){
+      node.textContent = t;
+      node.classList.remove("tick"); void node.offsetWidth; node.classList.add("tick");
+    }
+  };
+  const upd = () => {
+    let diff = target - Date.now();
+    if(diff <= 0){
+      diff = 0; clearInterval(iv);
+      note.textContent = "The wait is over — the celebrations have begun!";
+    }
+    const s = Math.floor(diff/1000);
+    set(D, Math.floor(s/86400)); set(H, Math.floor(s/3600)%24);
+    set(M, Math.floor(s/60)%60);  set(S, s%60);
+  };
+  upd();
+  const iv = setInterval(upd, 1000);
+})();
+
+/* ════════════════════ 10. GALLERY & LIGHTBOX ════════════════════ */
+const grid = el("galleryGrid");
+galleryImages.forEach((im, i) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "g-item rv" + (im.wide ? " wide" : "");
+  b.setAttribute("aria-label", "View photo: " + im.caption);
+  b.innerHTML =
+    '<img src="' + im.src + '" alt="' + im.alt + '" loading="lazy" decoding="async">' +
+    '<span class="g-cap">' + im.caption + "</span>";
+  b.addEventListener("click", () => openLb(i));
+  grid.appendChild(b);
+});
+
+const lb = el("lightbox"), lbImg = el("lbImg"), lbCap = el("lbCap"), lbCount = el("lbCount");
+let lbIndex = 0, lbFocus = null, touchX = 0;
+function renderLb(){
+  const im = galleryImages[lbIndex];
+  lbImg.src = im.full || im.src;
+  lbImg.alt = im.alt;
+  lbCap.textContent = im.caption;
+  lbCount.textContent = (lbIndex+1) + " / " + galleryImages.length;
+  lbImg.style.animation = "none"; void lbImg.offsetWidth; lbImg.style.animation = "";
+}
+function openLb(i){
+  lbIndex = i; lbFocus = document.activeElement;
+  renderLb();
+  lb.classList.add("open");
+  document.body.classList.add("locked");
+  el("lbClose").focus();
+}
+function closeLb(){
+  lb.classList.remove("open");
+  document.body.classList.remove("locked");
+  if(lbFocus) lbFocus.focus();
+}
+function stepLb(dir){
+  lbIndex = (lbIndex + dir + galleryImages.length) % galleryImages.length;
+  renderLb();
+}
+el("lbClose").addEventListener("click", closeLb);
+el("lbPrev").addEventListener("click", () => stepLb(-1));
+el("lbNext").addEventListener("click", () => stepLb(1));
+lb.addEventListener("click", e => { if(e.target === lb) closeLb(); });
+lb.addEventListener("touchstart", e => { touchX = e.touches[0].clientX; }, { passive:true });
+lb.addEventListener("touchend", e => {
+  const dx = e.changedTouches[0].clientX - touchX;
+  if(Math.abs(dx) > 45) stepLb(dx < 0 ? 1 : -1);
+}, { passive:true });
+document.addEventListener("keydown", e => {
+  if(lb.classList.contains("open")){
+    if(e.key === "Escape") closeLb();
+    if(e.key === "ArrowLeft") stepLb(-1);
+    if(e.key === "ArrowRight") stepLb(1);
+  }else if(menu.classList.contains("open") && e.key === "Escape"){
+    setMenu(false);
+  }
+});
+
+/* ════════════════════ 11. VENUE · RSVP · SHARE ════════════════════ */
+el("venueBtn").addEventListener("click", () => {
+  if(C.googleMapsUrl) window.open(C.googleMapsUrl, "_blank", "noopener");
+  else toast("The map will be shared soon — the address arrives with the formal card.");
+});
+el("rsvpYes").addEventListener("click", () => {
+  if(C.rsvpWhatsApp) window.open(C.rsvpWhatsApp, "_blank", "noopener");
+  else toast("RSVP opens soon — we can't wait to celebrate with you!");
+});
+el("rsvpNo").addEventListener("click", () => {
+  if(C.rsvpWhatsApp) window.open(C.rsvpWhatsApp, "_blank", "noopener");
+  else toast("You will be dearly missed — thank you for letting us know.");
+});
+el("shareBtn").addEventListener("click", async () => {
+  const data = {
+    title: C.groomFirst + " & " + C.brideFirst,
+    text: "You are cordially invited to the wedding of " + C.groomName + " & " + C.brideName + " — " + C.weddingYear + ".",
+    url: location.href
+  };
+  try{
+    if(navigator.share){ await navigator.share(data); return; }
+  }catch(e){ return; }
+  try{
+    await navigator.clipboard.writeText(location.href);
+    toast("Invitation link copied — share it with your loved ones");
+  }catch(e){
+    toast("Copy this page's address to share the invitation");
+  }
+});
+
+/* ════════════════════ 12. SCROLL REVEAL (armed once the envelope opens) ════════════════════ */
+function initReveal(){
+  if(revealReady) return;
+  revealReady = true;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+    });
+  }, { threshold: .12 });
+  $$(".rv").forEach(n => io.observe(n));
+}
+</script>
+</body>
+</html>
