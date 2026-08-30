@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="seal" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#c0392b"/>
+      <stop offset="60%" stop-color="#7b1e1e"/>
+      <stop offset="100%" stop-color="#4a0f0f"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e08a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a07b1e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#seal)"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.7"/>
+  <text x="32" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="url(#gold)" text-anchor="middle">IK</text>
+</svg>

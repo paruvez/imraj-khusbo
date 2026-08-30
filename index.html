@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#3b0a0a" />
+  <meta name="description" content="Royal Indian Wedding Invitation — Imraj Molla & Khusbo, 2027. Join us to celebrate our wedding at night at Our Home." />
+  <title>Imraj &amp; Khusbo — Royal Wedding Invitation 2027</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Tangerine:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Marcellus&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============================================================
+       ENVELOPE OPENING SCREEN
+       Shown first. Visitor taps the wax seal to open the invitation.
+       ============================================================ -->
+  <div id="envelope-screen" class="envelope-screen" role="dialog" aria-label="Wedding invitation envelope. Tap the seal to open.">
+    <!-- Floating gold particles -->
+    <div class="env-particles" aria-hidden="true"></div>
+
+    <!-- Decorative vignette -->
+    <div class="env-vignette" aria-hidden="true"></div>
+
+    <!-- Subtle floating dust -->
+    <div class="env-dust" aria-hidden="true"></div>
+
+    <!-- The envelope -->
+    <div class="envelope-wrap" id="envelopeWrap">
+      <div class="envelope" id="envelope">
+        <!-- Envelope back (body) -->
+        <div class="env-back" aria-hidden="true"></div>
+
+        <!-- The invitation card that slides out -->
+        <div class="env-card" id="envCard" aria-hidden="true">
+          <div class="env-card-inner">
+            <div class="env-card-ornament">❖</div>
+            <div class="env-card-script">With blessings</div>
+            <div class="env-card-names">I &amp; K</div>
+            <div class="env-card-year">2027</div>
+            <div class="env-card-ornament">❖</div>
+          </div>
+        </div>
+
+        <!-- Eyebrow text (sits above all envelope layers) -->
+        <div class="env-eyebrow">Wedding Invitation</div>
+
+        <!-- Envelope front face -->
+        <div class="env-front">
+          <div class="env-border" aria-hidden="true">
+            <span class="corner tl"></span>
+            <span class="corner tr"></span>
+            <span class="corner bl"></span>
+            <span class="corner br"></span>
+          </div>
+
+          <div class="env-text">
+            <div class="env-names">
+              <span class="env-name">Imraj Molla</span>
+              <span class="env-amp">&amp;</span>
+              <span class="env-name">Khusbo</span>
+            </div>
+            <div class="env-year">2027</div>
+          </div>
+
+          <!-- The wax seal -->
+          <button class="wax-seal" id="waxSeal" type="button" aria-label="Tap the seal to open the invitation">
+            <span class="seal-inner">
+              <span class="seal-letters">I&nbsp;&amp;&nbsp;K</span>
+            </span>
+            <span class="seal-ring" aria-hidden="true"></span>
+          </button>
+
+          <div class="env-tap-hint" id="tapHint">Tap the seal to open</div>
+        </div>
+
+        <!-- Envelope flap (opens upward) -->
+        <div class="env-flap" id="envFlap" aria-hidden="true">
+          <div class="flap-triangle"></div>
+          <div class="flap-shadow"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Petals & burst that appear on open -->
+    <div class="env-petals" id="envPetals" aria-hidden="true"></div>
+    <div class="env-burst" id="envBurst" aria-hidden="true"></div>
+  </div>
+
+  <!-- ============================================================
+       MAIN INVITATION (revealed after envelope opens)
+       ============================================================ -->
+  <main id="main-invitation" class="main-invitation" aria-hidden="true">
+
+    <!-- ===== Navigation ===== -->
+    <header class="nav-header" id="navHeader">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-brand" aria-label="Imraj and Khusbo wedding home">
+          <span class="nav-brand-mono">I&amp;K</span>
+          <span class="nav-brand-text">2027</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+          <a href="#hero" class="nav-link">Home</a>
+          <a href="#story" class="nav-link">Our Story</a>
+          <a href="#wedding" class="nav-link">Wedding</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#venue" class="nav-link">Venue</a>
+          <a href="#rsvp" class="nav-link">RSVP</a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+          <span class="toggle-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <a href="#hero" class="mobile-link" data-close-menu>Home</a>
+        <a href="#story" class="mobile-link" data-close-menu>Our Story</a>
+        <a href="#wedding" class="mobile-link" data-close-menu>Wedding</a>
+        <a href="#gallery" class="mobile-link" data-close-menu>Gallery</a>
+        <a href="#venue" class="mobile-link" data-close-menu>Venue</a>
+        <a href="#rsvp" class="mobile-link" data-close-menu>RSVP</a>
+      </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="hero-vignette"></div>
+      </div>
+      <div class="hero-particles" aria-hidden="true" id="heroParticles"></div>
+      <div class="hero-petals" aria-hidden="true" id="heroPetals"></div>
+
+      <div class="hero-arch" aria-hidden="true">
+        <svg class="arch-svg" viewBox="0 0 400 600" preserveAspectRatio="xMidYMid meet" role="presentation">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#f7e08a"/>
+              <stop offset="50%" stop-color="#d4af37"/>
+              <stop offset="100%" stop-color="#8a6d1f"/>
+            </linearGradient>
+          </defs>
+          <path d="M40,580 L40,220 Q40,40 200,40 Q360,40 360,220 L360,580"
+                fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+          <path d="M70,580 L70,225 Q70,70 200,70 Q330,70 330,225 L330,580"
+                fill="none" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.7"/>
+          <!-- Top ornament -->
+          <circle cx="200" cy="40" r="8" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+          <circle cx="200" cy="40" r="3" fill="url(#goldGrad)"/>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-top-orn reveal" data-reveal>
+          <span class="orn-line"></span>
+          <span class="orn-diamond">❖</span>
+          <span class="orn-line"></span>
+        </div>
+
+        <p class="hero-devanagari reveal" data-reveal>शुभ विवाह</p>
+
+        <h1 class="hero-names">
+          <span class="hero-name reveal" data-reveal data-delay="120">Imraj Molla</span>
+          <span class="hero-amp reveal" data-reveal data-delay="260">&amp;</span>
+          <span class="hero-name reveal" data-reveal data-delay="380">Khusbo</span>
+        </h1>
+
+        <div class="hero-divider reveal" data-reveal data-delay="500">
+          <span class="orn-line"></span>
+          <span class="orn-lotus">❁</span>
+          <span class="orn-line"></span>
+        </div>
+
+        <p class="hero-invite reveal" data-reveal data-delay="560">
+          Together with their families<br />
+          joyfully invite you to celebrate their wedding
+        </p>
+
+        <div class="hero-meta reveal" data-reveal data-delay="640">
+          <div class="hero-meta-item">
+            <span class="meta-label">Year</span>
+            <span class="meta-value">2027</span>
+          </div>
+          <div class="meta-sep">•</div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Date</span>
+            <span class="meta-value">Coming Soon</span>
+          </div>
+          <div class="meta-sep">•</div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Time</span>
+            <span class="meta-value">Night</span>
+          </div>
+          <div class="meta-sep">•</div>
+          <div class="hero-meta-item">
+            <span class="meta-label">Venue</span>
+            <span class="meta-value">Our Home</span>
+          </div>
+        </div>
+
+        <a href="#story" class="hero-scroll reveal" data-reveal data-delay="760" aria-label="Scroll to our story">
+          <span class="scroll-text">Begin the journey</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== COUNTDOWN ===== -->
+    <section class="countdown-section section" id="countdown">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>The Awaited Day</h2>
+      <p class="section-subtitle reveal" data-reveal>Counting every moment until forever begins</p>
+
+      <div class="countdown reveal" data-reveal>
+        <div class="cd-unit">
+          <span class="cd-num" id="cdDays">00</span>
+          <span class="cd-label">Days</span>
+        </div>
+        <span class="cd-sep" aria-hidden="true">:</span>
+        <div class="cd-unit">
+          <span class="cd-num" id="cdHours">00</span>
+          <span class="cd-label">Hours</span>
+        </div>
+        <span class="cd-sep" aria-hidden="true">:</span>
+        <div class="cd-unit">
+          <span class="cd-num" id="cdMins">00</span>
+          <span class="cd-label">Minutes</span>
+        </div>
+        <span class="cd-sep" aria-hidden="true">:</span>
+        <div class="cd-unit">
+          <span class="cd-num" id="cdSecs">00</span>
+          <span class="cd-label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="countdown-note reveal" data-reveal>Demo date — final date to be announced.</p>
+    </section>
+
+    <!-- ===== OUR STORY ===== -->
+    <section class="story-section section" id="story">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>Our Story</h2>
+      <p class="section-subtitle reveal" data-reveal>A journey written by destiny</p>
+
+      <div class="story-grid">
+        <div class="story-image reveal" data-reveal>
+          <img src="assets/images/wedding-couple-demo.webp"
+               alt="Demo illustration of a couple under an ornate golden mandap"
+               loading="lazy" width="600" height="800" />
+          <div class="story-image-frame" aria-hidden="true"></div>
+        </div>
+
+        <div class="story-text reveal" data-reveal data-delay="160">
+          <p class="story-lead">Two hearts. One journey. A lifetime of togetherness.</p>
+          <p>
+            In the warmth of family and the glow of tradition, Imraj and Khusbo
+            found a love that grew quietly — like a lotus blooming in still water.
+            What began as shared smiles and stolen glances became a promise
+            woven with trust, laughter, and dreams.
+          </p>
+          <p>
+            Through seasons of change, their bond only deepened — rooted in
+            respect, nurtured by patience, and blessed by the people who love
+            them most. Now, beneath the golden arches of their forever, they
+            invite you to witness the moment their two paths become one.
+          </p>
+          <p class="story-quote">
+            “And when our hands met, time itself paused to bless us.”
+          </p>
+          <p class="story-note">— Demo content. Replace with your real story in <code>index.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WEDDING EVENTS ===== -->
+    <section class="wedding-section section" id="wedding">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>Wedding Events</h2>
+      <p class="section-subtitle reveal" data-reveal>Join us for the celebrations</p>
+
+      <div class="events-timeline">
+        <div class="event-card reveal" data-reveal>
+          <div class="event-marker" aria-hidden="true">
+            <span class="event-dot"></span>
+          </div>
+          <div class="event-body">
+            <div class="event-icon" aria-hidden="true">❁</div>
+            <h3 class="event-title">Wedding Ceremony</h3>
+            <p class="event-date"><time datetime="2027-12-12T20:00">12 December 2027</time></p>
+            <p class="event-time">8:00 PM onwards</p>
+            <p class="event-venue">The Molla Residence</p>
+            <p class="event-desc">The sacred vows, the seven pheras, and the blessing of forever — witnessed under the stars.</p>
+          </div>
+        </div>
+
+        <div class="event-card reveal" data-reveal data-delay="120">
+          <div class="event-marker" aria-hidden="true">
+            <span class="event-dot"></span>
+          </div>
+          <div class="event-body">
+            <div class="event-icon" aria-hidden="true">✦</div>
+            <h3 class="event-title">Reception</h3>
+            <p class="event-date"><time datetime="2027-12-13T19:00">13 December 2027</time></p>
+            <p class="event-time">7:00 PM onwards</p>
+            <p class="event-venue">Demo Reception Venue</p>
+            <p class="event-desc">An evening of celebration, music, and joy — as two families become one.</p>
+          </div>
+        </div>
+      </div>
+      <p class="section-note reveal" data-reveal>Demo event details — edit in <code>index.html</code>.</p>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery-section section" id="gallery">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>Gallery</h2>
+      <p class="section-subtitle reveal" data-reveal>Glimpses of love &amp; celebration</p>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Images are rendered by script.js from the gallery config so they all share lazy loading + alt text.
+             They are also written here as <noscript> fallback for no-JS browsers. -->
+        <noscript>
+          <img src="assets/images/royal-wedding-01.webp" alt="Royal Indian wedding mandap decoration" />
+          <img src="assets/images/royal-wedding-02.webp" alt="Elegant Indian wedding ceremony scene" />
+          <img src="assets/images/royal-wedding-03.webp" alt="Luxurious Indian wedding stage decoration" />
+          <img src="assets/images/indian-wedding-04.webp" alt="Traditional Indian wedding decoration close-up" />
+          <img src="assets/images/wedding-decoration-01.webp" alt="Marigold and rose floral arrangement" />
+          <img src="assets/images/wedding-couple-demo.webp" alt="Demo illustration of a wedding couple" />
+          <img src="assets/images/wedding-mehndi.webp" alt="Intricate Indian henna mehndi patterns" />
+          <img src="assets/images/wedding-rings.webp" alt="Indian wedding rings on ornate gold cushion" />
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===== VENUE ===== -->
+    <section class="venue-section section" id="venue">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>The Venue</h2>
+      <p class="section-subtitle reveal" data-reveal>Where the celebration unfolds</p>
+
+      <div class="venue-card reveal" data-reveal>
+        <div class="venue-image">
+          <img src="assets/images/royal-wedding-03.webp" alt="Luxurious Indian wedding venue decoration" loading="lazy" width="600" height="800" />
+        </div>
+        <div class="venue-info">
+          <h3 class="venue-name">The Molla Residence</h3>
+          <p class="venue-address">Kolkata, West Bengal, India</p>
+          <p class="venue-desc">
+            A celebration held close to the heart — at our family home,
+            adorned with light, flowers, and the warmth of loved ones.
+          </p>
+          <button class="btn btn-outline" id="viewLocationBtn" type="button" aria-label="View location on map" disabled>
+            <span class="btn-icon" aria-hidden="true">📍</span>
+            <span class="btn-text">View Location</span>
+          </button>
+          <p class="venue-note" id="venueNote" hidden>Google Maps link coming soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RSVP ===== -->
+    <section class="rsvp-section section" id="rsvp">
+      <div class="section-ornament-top" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <h2 class="section-title reveal" data-reveal>Will You Join Us?</h2>
+      <p class="section-subtitle reveal" data-reveal>Your presence is the greatest blessing</p>
+
+      <div class="rsvp-card reveal" data-reveal id="rsvpCard">
+        <p class="rsvp-question">We would be honoured to celebrate with you</p>
+
+        <div class="rsvp-buttons">
+          <button class="btn btn-primary rsvp-btn" id="rsvpYes" type="button">
+            <span aria-hidden="true">❤</span>
+            <span>Yes, I'll be there</span>
+          </button>
+          <button class="btn btn-ghost rsvp-btn" id="rsvpNo" type="button">
+            <span aria-hidden="true">✿</span>
+            <span>Sorry, can't make it</span>
+          </button>
+        </div>
+
+        <p class="rsvp-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+        <p class="rsvp-note" id="rsvpNote">RSVP coming soon — check back shortly.</p>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-ornament" aria-hidden="true">
+        <span class="orn-line"></span><span class="orn-diamond">❖</span><span class="orn-line"></span>
+      </div>
+      <div class="footer-names">Imraj &amp; Khusbo</div>
+      <div class="footer-year">Royal Wedding · 2027</div>
+      <div class="footer-actions">
+        <button class="btn btn-ghost btn-sm" id="shareBtn" type="button" aria-label="Share invitation">
+          <span aria-hidden="true">↗</span> Share Invitation
+        </button>
+        <button class="btn btn-ghost btn-sm" id="shareCopyBtn" type="button" aria-label="Copy invitation link">
+          <span aria-hidden="true">⧉</span> Copy Link
+        </button>
+      </div>
+      <p class="footer-love">Made with love &amp; light</p>
+    </footer>
+  </main>
+
+  <!-- Floating music button -->
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Play or pause wedding music" aria-pressed="false" hidden>
+    <span class="music-icon" aria-hidden="true">🎵</span>
+    <span class="music-bars" aria-hidden="true">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </span>
+  </button>
+
+  <!-- Audio element -->
+  <audio id="weddingAudio" preload="none" loop>
+    <source src="assets/audio/wedding.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lb-close" id="lbClose" type="button" aria-label="Close image viewer">&times;</button>
+    <button class="lb-prev" id="lbPrev" type="button" aria-label="Previous image">&lsaquo;</button>
+    <button class="lb-next" id="lbNext" type="button" aria-label="Next image">&rsaquo;</button>
+    <figure class="lb-figure">
+      <img class="lb-img" id="lbImg" src="" alt="" />
+      <figcaption class="lb-caption" id="lbCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
